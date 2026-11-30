@@ -103,3 +103,6 @@
 [submodule "ports/bad-onion/source"]
 	path = ports/bad-onion/source
 	url = https://github.com/Kryptikone316/bad-onion-port.git
+[submodule "ports/castleofdemon/source"]
+	path = ports/castleofdemon/source
+	url = https://github.com/Kryptikone316/castle-of-demon-port.git
