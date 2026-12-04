@@ -106,3 +106,6 @@
 [submodule "ports/zombieattack/source"]
 	path = ports/zombieattack/source
 	url = https://github.com/Kryptikone316/zombie-attack-zinc-port.git
+[submodule "ports/castleofdemon/source"]
+	path = ports/castleofdemon/source
+	url = https://github.com/Kryptikone316/castle-of-demon-port.git

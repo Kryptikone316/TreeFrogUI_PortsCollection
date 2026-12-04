@@ -1,0 +1,14 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "castleofdemon",
+  "name": "Castle of Demon",
+  "launcher": "Castle of Demon.sh",
+  "launch": {
+    "type": "native",
+    "binary": "castleofdemon.mipsel"
+  },
+  "required_file_sets": [],
+  "setup_guide": "docs/setup/castleofdemon.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/castleofdemon.md"
+}
