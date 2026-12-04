@@ -11,7 +11,7 @@ archives.
 
 ## Supported ports
 
-Currently this repo has 36 available ports, as showed on the tables bellow.
+Currently this repo has 37 available ports, as showed on the tables bellow.
 
 ### Standalone ports
 
@@ -43,6 +43,7 @@ Currently this repo has 36 available ports, as showed on the tables bellow.
   <tr>
     <td align="center"><a href="docs/setup/froggytuxracer.md"><img src="ports/froggytuxracer/boxart.png" width="150" alt="Tux Racer floppy box art"><br><strong>Tux Racer</strong></a></td>
     <td align="center"><a href="docs/setup/watercloset.md"><img src="ports/watercloset/boxart.png" width="150" alt="Water Closet floppy box art"><br><strong>Water Closet</strong></a></td>
+    <td align="center"><a href="docs/setup/zombieattack.md"><img src="ports/zombieattack/boxart.png" width="150" alt="Zombie Attack floppy box art"><br><strong>Zombie Attack</strong></a></td>
   </tr>
 </table>
 
