@@ -1,0 +1,21 @@
+Zombie Attack
+  Original game (c) 2009 Kamil Pawlowski. Free software: the author's site says "licensing on GPL v3", and the
+  source files carry GPL notices (version 2 or later, or version 3 or later). Its art and font are used as part
+  of the game (NOTICE.md). Its sound samples are not covered by the GPL and are not included; the port plays
+  sounds of its own, and a player may add the originals (data/original-sounds/README.txt).
+
+Zombie Attack for the SF3500 (this port: game, drawing, speech, packaging)
+  (c) 2026 AthruZ (Kryptikone316), GNU General Public License version 3 or later (LICENSE). That covers the Zinc
+  and C source, the Enhanced Game artwork, the replacement sounds, the box art and the documentation. The
+  artwork and the sounds were made with AI assistance; NOTICE.md says how.
+
+Language and compiler
+  The game is written in Zinc 1.3, (c) Marc Kerbiquet, GNU General Public License version 2 or later
+  (https://tibleiz.net/zinc/). Zinc is needed to build the game, not to run it, and no Zinc library code is in the
+  program. Its source is in the source/ submodule (third_party/zinc-1.3).
+
+SF3500 layer
+  The display and gamepad glue is derived from TreeFrogUI's pico286 SF3000 patch; the sound glue follows
+  picoarch (by way of TreeFrogUI).
+
+No other libraries are linked in: the program uses only the device's own libc, libdl and libpthread.
