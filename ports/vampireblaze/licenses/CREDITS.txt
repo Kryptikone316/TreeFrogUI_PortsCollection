@@ -1,0 +1,23 @@
+Vampire Blaze, the game (not included)
+  (c) dhr-Lab / dHR研 (developer and publisher on Steam, app 4434310, released 24 March 2026). Free to play. The
+  game's own credits read "RED式 DraculaGame Project (2005~2007)". This port is fan-made, unofficial, and not
+  made, checked or endorsed by the game's makers. None of the game's files are in this package: the player
+  brings their own copy.
+
+Vampire Blaze for the SF3500 (this port: engine, menus, language support, tools, packaging)
+  (c) 2026 AthruZ (Kryptikone316), MIT licence (port-mit.txt). The licence does not cover the game. The
+  translations in lang/ are unofficial drafts that no native speaker has checked.
+
+Linked in
+  stb_image, Sean Barrett and others, public domain or MIT (stb_image.txt).
+  dr_mp3, David Reid, based on minimp3 by lieff, public domain or MIT-0 (dr_mp3.txt).
+  font8x8 basic table, Daniel Hepper, public domain (font8x8.txt).
+
+Letter pictures (the words the port paints)
+  Noto Sans CJK Bold, (c) 2014-2021 Adobe, SIL OFL 1.1 (OFL-NotoSansCJK.txt).
+  Noto Sans Bold, Copyright 2015 Google LLC, SIL OFL 1.1 (OFL-NotoSans.txt).
+  DejaVu Sans and Serif Condensed Bold, the DejaVu fonts licence (DejaVu-LICENSE.txt).
+
+SF3500 layer
+  The display, audio and gamepad glue (source: src/sf3500/) is derived from TreeFrogUI's pico286 SF3000 patch and
+  picoarch's SF3000 code.

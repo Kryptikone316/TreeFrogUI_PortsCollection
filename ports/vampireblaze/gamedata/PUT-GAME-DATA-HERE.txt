@@ -1,0 +1,5 @@
+Put the game's "vampireblaze" folder in this folder, so that this file exists:
+    gamedata/vampireblaze/scene.scn
+The port does not include the game. Vampire Blaze is free on Steam (app 4434310); copy the folder from a Steam
+install, or fetch it with SteamCMD. Saves, settings and the picture cache the first start makes live here too.
+Setup guide: https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/vampireblaze.md
