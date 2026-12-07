@@ -1,0 +1,16 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "pockettactics",
+  "name": "Pocket Tactics",
+  "launcher": "Pocket Tactics.sh",
+  "launch": {
+    "type": "native",
+    "binary": "pockettactics.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/pocket_tactics.pck"]
+  ],
+  "setup_guide": "docs/setup/pockettactics.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/pockettactics.md"
+}
