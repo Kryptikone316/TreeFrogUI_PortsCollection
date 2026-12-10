@@ -1,0 +1,5 @@
+Put the game's file in this folder, named exactly:
+    gamedata/domeromantik_linux.x86_64
+The port does not include the game. Dome Romantik is free on itch.io: download the Linux version and take
+domeromantik_linux.x86_64 out of it. The game's saved progress is kept next to the port, in save/.
+Setup guide: https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/domeromantik.md
