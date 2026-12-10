@@ -1,0 +1,5 @@
+Put the game's file in this folder, named exactly:
+    gamedata/diverDown.pck
+The port does not include the game. Diver Down is free on itch.io: download the Linux version and take
+diverDown.pck out of the zip (version 1.1 or later). The game's saved progress is kept next to the port, in save/.
+Setup guide: https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/diverdown.md

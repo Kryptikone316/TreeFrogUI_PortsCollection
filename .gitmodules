@@ -109,3 +109,6 @@
 [submodule "ports/castleofdemon/source"]
 	path = ports/castleofdemon/source
 	url = https://github.com/Kryptikone316/castle-of-demon-port.git
+[submodule "ports/diverdown/source"]
+	path = ports/diverdown/source
+	url = https://github.com/Kryptikone316/diver-down-port.git
