@@ -47,9 +47,15 @@ roms/ports/vampireblaze/
         └── ST00/ ...
 ```
 
-Select **Vampire Blaze** under **Games → Ports** to start. If the files are missing or in the wrong place,
-TreeFrogUI shows a help screen with a link to this page instead. If they are a different build of the game, the
-port says so on screen. Your own files are only read, never changed.
+The `vampireblaze` folder itself must sit in `gamedata/` (not its contents, and not inside another folder), so that
+`gamedata/vampireblaze/scene.scn` exists. Select **Vampire Blaze** under **Games → Ports** to start. If the files are
+missing or in the wrong place, TreeFrogUI shows a help screen with a link to this page instead. Your own files are
+only read, never changed.
+
+**Which build.** The port was made and tested with Steam build 22208563. If Steam has since updated the game, a newer
+build is tried but is untested and may not run (the log says "newer or different Steam build (not tested)"); files
+that are not a Steam release of the game at all are refused with a screen saying so. Method B above, with the manifest
+shown, always fetches the tested build, whatever Steam's current one is.
 
 ## The first start
 
