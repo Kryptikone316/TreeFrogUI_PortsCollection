@@ -27,7 +27,7 @@ roms/ports/pockettactics/
     └── pocket_tactics.pck
 ```
 
-(`PocketTactics.pck`, the file from the PortMaster version of the game, also works if it is put in `gamedata/`.)
+Use the file from the authors' page. A Godot game file carries the game's scripts, and the engine runs whatever scripts are in the file it is given, so a copy from anywhere else is best avoided.
 
 Select **Pocket Tactics** under **Games → Ports** to start. If the file is missing or in the wrong place, TreeFrogUI
 shows a help screen with a link to this page instead. Your file is only read, never changed.
