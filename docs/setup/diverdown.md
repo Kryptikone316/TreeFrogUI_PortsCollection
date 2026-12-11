@@ -27,8 +27,9 @@ roms/ports/diverdown/
     └── diverDown.pck
 ```
 
-Select **Diver Down** under **Games → Ports** to start. If the file is missing or in the wrong place, TreeFrogUI shows a
-help screen with a link to this page instead. Your file is only read, never changed.
+Select **Diver Down** under **Games → Ports** to start. If the file is missing or in the wrong place, the game does not
+start; front-ends that have the missing-files screen show a help screen with a link to this page. Your file is only read,
+never changed.
 
 ## The settings screen
 
@@ -66,7 +67,7 @@ The game runs from its own file, unchanged. The processor has no graphics chip, 
 the ripple when diving is drawn by the processor with slightly harder edges, the aim arrow is a little larger so that its
 direction reads at this resolution, and the screen is not darkened while she is submerged; instead she sinks into the
 ground as a dark, smoky shape. The game runs at roughly 25 to 35 frames per second on the SF3500, a little less in the
-busiest moments; Medium or Light help there. Not tested on the other devices.
+busiest moments; Medium or Light help there. Tested on the SF3500 only. Played on the device from the first stage to Stage 14; Stages 15 to 21 and the end screen are checked only in an emulator so far.
 
 ## Saves, settings and logs
 
