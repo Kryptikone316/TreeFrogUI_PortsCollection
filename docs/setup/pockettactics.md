@@ -3,7 +3,7 @@
 Pocket Tactics is a GameBoy-styled tactics game by Team Potato, made for GBJAM 8 (2020): you lead a small band of
 units across turn-based maps, with a story told in short dialogue scenes, and every picture is drawn for a 160x144
 screen. This is an unofficial, fan-made port that runs it on TreeFrogUI devices: the game is a Godot 3 project, and the
-port is a build of Godot 3.3.4 for the device that draws in software. The source is at
+port is a build of Godot 3.5.3 for the device that draws in software (the game's file was made with 3.3.4, which the newer engine opens). The source is at
 [Kryptikone316/pocket-tactics-port](https://github.com/Kryptikone316/pocket-tactics-port). It is not made, checked or
 endorsed by the game's makers.
 
