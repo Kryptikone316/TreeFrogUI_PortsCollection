@@ -112,3 +112,6 @@
 [submodule "ports/pockettactics/source"]
 	path = ports/pockettactics/source
 	url = https://github.com/Kryptikone316/pocket-tactics-port.git
+[submodule "ports/vampireblaze/source"]
+	path = ports/vampireblaze/source
+	url = https://github.com/Kryptikone316/vampire-blaze-port.git
