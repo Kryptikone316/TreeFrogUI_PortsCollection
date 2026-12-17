@@ -1,0 +1,16 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "vampireblaze",
+  "name": "Vampire Blaze",
+  "launcher": "Vampire Blaze.sh",
+  "launch": {
+    "type": "native",
+    "binary": "vampireblaze.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/vampireblaze/scene.scn"]
+  ],
+  "setup_guide": "docs/setup/vampireblaze.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/vampireblaze.md"
+}
