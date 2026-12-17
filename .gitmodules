@@ -124,3 +124,6 @@
 [submodule "ports/vampireblaze/source"]
 	path = ports/vampireblaze/source
 	url = https://github.com/Kryptikone316/vampire-blaze-port.git
+[submodule "ports/gormlessbubbling/source"]
+	path = ports/gormlessbubbling/source
+	url = https://github.com/Kryptikone316/gormless-bubbling-port.git
