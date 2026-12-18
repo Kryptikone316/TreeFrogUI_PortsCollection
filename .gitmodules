@@ -124,3 +124,6 @@
 [submodule "ports/vampireblaze/source"]
 	path = ports/vampireblaze/source
 	url = https://github.com/Kryptikone316/vampire-blaze-port.git
+[submodule "ports/minigolf/source"]
+	path = ports/minigolf/source
+	url = https://github.com/Kryptikone316/natomic-minigolf-port.git

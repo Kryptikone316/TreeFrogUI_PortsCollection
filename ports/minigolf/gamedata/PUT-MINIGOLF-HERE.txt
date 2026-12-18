@@ -1,0 +1,3 @@
+Copy the game's download (minigolf.zip, or the minigolf.exe inside it), as it is, into this folder, then start the port.
+The port does not include the game. Download: https://www.caiman.us/scripts/fw/f325.html
+Setup guide: https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/minigolf.md
