@@ -11,7 +11,7 @@ archives.
 
 ## Supported ports
 
-Currently this repo has 44 available ports, as showed on the tables bellow.
+Currently this repo has 45 available ports, as showed on the tables bellow.
 
 ### Standalone ports
 
@@ -62,21 +62,22 @@ Currently this repo has 44 available ports, as showed on the tables bellow.
   </tr>
   <tr>
     <td align="center"><a href="docs/setup/froggymania.md"><img src="ports/froggymania/boxart.png" width="150" alt="FroggyMania floppy box art"><br><strong>FroggyMania</strong></a></td>
+    <td align="center"><a href="docs/setup/gormlessbubbling.md"><img src="ports/gormlessbubbling/boxart.png" width="150" alt="Gormless Bubbling floppy box art"><br><strong>Gormless Bubbling</strong></a></td>
     <td align="center"><a href="docs/setup/hurdler.md"><img src="ports/hurdler/boxart.png" width="150" alt="Hurdler floppy box art"><br><strong>Hurdler</strong></a></td>
     <td align="center"><a href="docs/setup/hcl.md"><img src="ports/hcl/boxart.png" width="150" alt="Hydra Castle Labyrinth floppy box art"><br><strong>Hydra Castle Labyrinth</strong></a></td>
     <td align="center"><a href="docs/setup/mcpe.md"><img src="ports/mcpe/boxart.png" width="150" alt="Minecraft PE floppy box art"><br><strong>Minecraft PE</strong></a></td>
     <td align="center"><a href="docs/setup/openlara.md"><img src="ports/openlara/boxart.png" width="150" alt="OpenLara floppy box art"><br><strong>OpenLara</strong></a></td>
-    <td align="center"><a href="docs/setup/pockettactics.md"><img src="ports/pockettactics/boxart.png" width="150" alt="Pocket Tactics floppy box art"><br><strong>Pocket Tactics</strong></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="docs/setup/pockettactics.md"><img src="ports/pockettactics/boxart.png" width="150" alt="Pocket Tactics floppy box art"><br><strong>Pocket Tactics</strong></a></td>
     <td align="center"><a href="docs/setup/psychosomnium.md"><img src="ports/psychosomnium/boxart.png" width="150" alt="Psychosomnium floppy box art"><br><strong>Psychosomnium</strong></a></td>
     <td align="center"><a href="docs/setup/quake.md"><img src="ports/quake/boxart.png" width="150" alt="Quake floppy box art"><br><strong>Quake</strong></a></td>
     <td align="center"><a href="docs/setup/quake2.md"><img src="ports/quake2/boxart.png" width="150" alt="Quake II floppy box art"><br><strong>Quake II</strong></a></td>
     <td align="center"><a href="docs/setup/skifree.md"><img src="ports/skifree/boxart.png" width="150" alt="SkiFree floppy box art"><br><strong>SkiFree</strong></a></td>
     <td align="center"><a href="docs/setup/spacecadet.md"><img src="ports/spacecadet/boxart.png" width="150" alt="Space Cadet Pinball floppy box art"><br><strong>Space Cadet Pinball</strong></a></td>
-    <td align="center"><a href="docs/setup/sorr.md"><img src="ports/sorr/boxart.png" width="150" alt="Streets of Rage Remake floppy box art"><br><strong>Streets of Rage Remake</strong></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="docs/setup/sorr.md"><img src="ports/sorr/boxart.png" width="150" alt="Streets of Rage Remake floppy box art"><br><strong>Streets of Rage Remake</strong></a></td>
     <td align="center"><a href="docs/setup/undertale.md"><img src="ports/undertale/boxart.png" width="150" alt="Undertale floppy box art"><br><strong>Undertale</strong></a></td>
     <td align="center"><a href="docs/setup/vampireblaze.md"><img src="ports/vampireblaze/boxart.png" width="150" alt="Vampire Blaze floppy box art"><br><strong>Vampire Blaze</strong></a></td>
     <td align="center"><a href="docs/setup/vvvvvv.md"><img src="ports/vvvvvv/boxart.png" width="150" alt="VVVVVV floppy box art"><br><strong>VVVVVV</strong></a></td>
