@@ -1,0 +1,29 @@
+Tubularix 0.5.1.7
+  (c) 2008-2011 Miguel Escudero Gestal. GNU General Public License version 3 or later (GPL-3.0.txt).
+  https://sourceforge.net/projects/tubularix/
+
+Tubularix for the SF3500 (this port: handheld UI, input, audio, music player, drawing and colour changes)
+  (c) 2026 AthruZ (Kryptikone316), GPL-3.0-or-later like the game. Source: see NOTICE.md.
+
+Bundled libraries (each is the unmodified upstream library, built for the handheld)
+  Qt 5.15.2 (QtCore, QtGui, QtWidgets, linuxfb platform plugin)   LGPL-3.0 (Qt-LGPL-3.0.txt, GPL-3.0.txt)
+  FreeType 2.10.4                                                 FreeType Licence (FreeType-FTL.txt)
+  PCRE2 10.36                                                     BSD-3-Clause (PCRE2.txt)
+  libpng 1.6.37                                                   libpng licence (libpng.txt)
+  zlib 1.2.11                                                     zlib licence (zlib.txt)
+  libogg 1.3.4                                                    BSD-3-Clause (libogg.txt)
+  Tremor (libvorbisidec)                                          BSD-3-Clause, Xiph.Org (Tremor.txt)
+  libatomic (GCC 6.3.0 runtime)                                   GPL-3.0 with the GCC Runtime Library
+                                                                  Exception 3.1 (GPL-3.0.txt;
+                                                                  https://www.gnu.org/licenses/gcc-exception-3.1.html)
+  Bitstream Vera Sans (fonts/Vera.ttf)                            Bitstream Vera licence (Bitstream-Vera.txt)
+
+Music
+  Six original tracks (tubmus_*): chord progressions from free-midi-chords, (c) 2019 Ludovic Drolez, MIT
+  (free-midi-chords-MIT.txt); SoundFont FluidR3_GM, Frank Wen, MIT (FluidR3_GM-licence-excerpt.txt).
+  Siciliano from Bach's Sonata No. 2 (BWV 1031): sequence (c) 2000 Lanny Chambers, free for non-commercial use.
+  The other sequences of public-domain and traditional pieces: see NOTICE.md.
+
+SF3500 layer
+  The audio, button and device-settings glue (src/hwaudio.*, joykey.*, tfenv.h in the source) is derived from
+  TreeFrogUI's and picoarch's SF3000 code.
