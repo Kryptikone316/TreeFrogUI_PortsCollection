@@ -109,6 +109,12 @@
 [submodule "ports/castleofdemon/source"]
 	path = ports/castleofdemon/source
 	url = https://github.com/Kryptikone316/castle-of-demon-port.git
+[submodule "ports/crossy/source"]
+	path = ports/crossy/source
+	url = https://github.com/Kryptikone316/crossy-clone-port.git
+[submodule "ports/tubularix/source"]
+	path = ports/tubularix/source
+	url = https://github.com/Kryptikone316/tubularix-port.git
 [submodule "ports/hurdler/source"]
 	path = ports/hurdler/source
 	url = https://github.com/Kryptikone316/hurdler-port.git
@@ -127,3 +133,6 @@
 [submodule "ports/minigolf/source"]
 	path = ports/minigolf/source
 	url = https://github.com/Kryptikone316/natomic-minigolf-port.git
+[submodule "ports/gormlessbubbling/source"]
+	path = ports/gormlessbubbling/source
+	url = https://github.com/Kryptikone316/gormless-bubbling-port.git
