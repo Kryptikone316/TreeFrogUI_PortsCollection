@@ -1,0 +1,17 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "hurdler",
+  "name": "Hurdler",
+  "launcher": "Hurdler.sh",
+  "launch": {
+    "type": "native",
+    "binary": "hurdler.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/hurdler_installer.zip"],
+    ["gamedata/hurdler_installer.exe"]
+  ],
+  "setup_guide": "docs/setup/hurdler.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/hurdler.md"
+}
