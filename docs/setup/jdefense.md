@@ -78,10 +78,14 @@ its title picture contains the TreeFrogUI logo and is CC BY-NC-SA 4.0 rather tha
 
 ## Supported devices
 
-The game draws through the SF3500's display driver and reads the pad the way TreeFrogUI's other ports do. It uses
-SDL2, SDL2_ttf and SDL2_image from the firmware's `cubegm/usr/lib`; the stock SD images of the SF3000, SF3000 HD,
-SF3100, SF3500, GB350 and R36SX all carry identical copies of those three libraries (SDL2 2.0.14.0, SDL2_ttf 2.0.14.1,
-SDL2_image 2.0.3). It has been tested on the SF3500 only.
+The game shows its frames through the display driver that TreeFrogUI names for the device (`TF_DRIVER` in
+`/tmp/tfdevice.env`; the SF3500 driver if none is named), like the other ports here, and reads the pad the way
+they do. That covers the devices that present with the driver's `disp_frame` call: SF3000, SF3000 HD, SF3100,
+SF3500 and GB350. The R36SX and R36HD present with `fbwrite` instead, which none of the ports in this collection
+support; `log.txt` says so when TreeFrogUI reports one of them. It uses SDL2, SDL2_ttf and SDL2_image from the
+firmware's `cubegm/usr/lib`; the stock SD images of the SF3000, SF3000 HD, SF3100, SF3500, GB350 and R36SX all
+carry identical copies of those three libraries (SDL2 2.0.14.0, SDL2_ttf 2.0.14.1, SDL2_image 2.0.3). It has been
+tested on the SF3500 only.
 
 ## Troubleshooting
 
