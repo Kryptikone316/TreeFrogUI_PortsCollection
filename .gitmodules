@@ -112,3 +112,18 @@
 [submodule "ports/tubularix/source"]
 	path = ports/tubularix/source
 	url = https://github.com/Kryptikone316/tubularix-port.git
+[submodule "ports/hurdler/source"]
+	path = ports/hurdler/source
+	url = https://github.com/Kryptikone316/hurdler-port.git
+[submodule "ports/domeromantik/source"]
+	path = ports/domeromantik/source
+	url = https://github.com/Kryptikone316/dome-romantik-port.git
+[submodule "ports/diverdown/source"]
+	path = ports/diverdown/source
+	url = https://github.com/Kryptikone316/diver-down-port.git
+[submodule "ports/pockettactics/source"]
+	path = ports/pockettactics/source
+	url = https://github.com/Kryptikone316/pocket-tactics-port.git
+[submodule "ports/vampireblaze/source"]
+	path = ports/vampireblaze/source
+	url = https://github.com/Kryptikone316/vampire-blaze-port.git
