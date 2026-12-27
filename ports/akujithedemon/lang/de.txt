@@ -1,0 +1,328 @@
+@code de
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NEUES SPIEL
+CONTINUE = WEITER
+OPTION = OPTIONEN
+EXIT = ENDE
+- OPTION - = - OPTIONEN -
+GAME LEVEL = SCHWIERIGKEIT
+SE VOLUME = EFFEKT-LAUTSTÄRKE
+MUSIC VOLUME = MUSIK-LAUTSTÄRKE
+LANGUAGE = SPRACHE
+GALLERY = GALERIE
+ON = AN
+OFF = AUS
+EASY = LEICHT
+NORMAL = NORMAL
+HARD = SCHWER
+TIME = ZEIT
+MANA = MANA
+---- RESULT ---- = ---- ERGEBNIS ----
+RESET = NEUSTART
+Yes = Ja
+No = Nein
+[%s] is discovered! = [%s] entdeckt!
+Firing = Schießen
+Fire Plus = Feuer+
+Charging = Aufladen
+Hi-Jumping = Hochsprung
+Dashing = Sprint
+Wall Jumping = Wandsprung
+Cloud = Wolke
+Bat = Fledermaus
+A Demon ruled this land... = Ein Dämon herrschte über dieses Land...
+his name was Akuji. = sein Name war Akuji.
+Akuji liked mischief... = Akuji liebte Unfug...
+This troubled the people! = Das beunruhigte die Menschen!
+Then, one day, a great hero = Eines Tages besuchte ein großer
+visited this country.. = Held dieses Land..
+After much fighting, Akuji = Nach langem Kampf wurde Akuji
+was defeated by this Hero. = von diesem Helden besiegt.
+The Hero was praised through = Der Held wurde im ganzen Land
+-out the land and became King. = gefeiert und wurde König.
+Akuji's powers were sealed = Akujis Kräfte wurden in
+into nine stones.... = neun Steinen versiegelt....
+And he was banished into a = Und er wurde in ein dunkles
+dark Labyrinth. = Labyrinth verbannt.
+Anyways. = Doch...
+In order for Akuji to = Damit Akuji sich am Helden
+have his revenge on the hero = rächen kann, muss er seine
+He must find his nine powers = neun Kräfte finden, hier in
+in this underground labyrinth! = diesem unterirdischen Labyrinth!
+Light covered Akuji as = Licht umhüllte Akuji, als
+he broke the last seal... = er das letzte Siegel brach...
+He's transforming back! = Er verwandelt sich zurück!
+What's going on?!? = Was ist da los?!?
+His horns are all that grew..! = Nur seine Hörner sind gewachsen..!
+Akuji learned a lesson. = Akuji hat eine Lektion gelernt.
+Disgusted, he decides to = Angewidert beschließt er,
+not cause mischief anymore. = keinen Unfug mehr zu treiben.
+JUMP BUTTON = SPRUNGTASTE
+FIRE BUTTON = FEUERTASTE
+[tk001]
+0 = Der [Held] hat dich gefangen! Du musst deine [9 Kräfte] finden, um zu entkommen!\e
+1 = Das sind [Manasteine].\kWenn du genug davon sammelst, wächst deine Lebensanzeige.\e
+2 = Drückst du zweimal in eine Richtung, kannst du [sprinten].\kProbier es gleich aus!\e
+3 = Das sind [Manasteine].\kSie sind nicht mehr hier...\e
+4 = Für diese Tür brauchst du den Rang "S".\e
+[tk002]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+2 = Sprichst du mit der [Teufelsstatue], kannst du dein Spiel speichern.\kDu solltest speichern, denn weiter vorn wird es gefährlich.\e
+[tk003]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+2 = Die grünen Augen heißen [Herohero].\kOhne einen bestimmten Gegenstand kommst du nicht an ihnen vorbei...\e
+3 = Mit der Feuertaste kannst du jetzt schießen.\kBesiegte Gegner lassen manchmal einen [Heilgegenstand] fallen.\e
+4 = Du kannst deinen Sprung feinsteuern, indem du die Taste früher loslässt.\e
+[tk004]
+0 = Speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+2 = Du hast [Galeriebuch #1] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk005]
+0 = Fortschritt speichern?\w
+1 = Daten gespeichert.\e
+2 = Weiter vorn wartet ein Boss.\kSpeichere unbedingt dein Spiel.\e
+[tk006]
+0 = Hier speichern?\w
+1 = Das Spiel wurde gespeichert.\e
+2 = Deine [Sprungkraft] ist gestiegen!\kJetzt kannst du Bereiche erkunden, die du noch nicht gesehen hast.\e
+[tk007]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+[tk008]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+2 = Dieser harte Block heißt [Gashi-gashi].\kOhne genug Feuerkraft kannst du ihn nicht zerstören.\e
+[tk009]
+0 = Spiel speichern?\w
+1 = OK. Speichern abgeschlossen.\e
+2 = Die Tür ist verschlossen, wie du siehst.\kIrgendwo hier muss ein [Schalter] sein.\e
+[tk010]
+0 = Spiel speichern?\w
+1 = Spiel gespeichert.\e
+2 = Du hast [Galeriebuch #2] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk011]
+0 = Spiel speichern?\w
+1 = Fertig.\e
+2 = Dieser blaue Klumpen heißt [Poyo-Poyo].\kSpringst du darauf, hüpfst du sehr hoch!\e
+[tk012]
+0 = Fortschritt speichern?\w
+1 = Fertig!\e
+2 = Dieser blaue Klumpen heißt [Poyo-Poyo].\kSpringst du darauf, hüpfst du sehr hoch!\kMit den Pfeiltasten kannst du außerdem deine Flugbahn ändern.\kDas heißt, wenn dein Timing stimmt.\e
+[tk013]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Deine [Feuerkraft] ist gestiegen!\kDein Feuer fliegt weiter und ist jetzt doppelt so stark.\e
+[tk014]
+0 = Fortschritt speichern?\w
+1 = Erledigt.\e
+2 = Eine Flamme geht an, wenn du Feuer auf den [Kerzenhalter] richtest.\kWenn alle brennen...\e
+[tk015]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+[tk016]
+0 = Spiel speichern?\w
+1 = Dein Spiel wurde gespeichert.\e
+2 = Oben auf dieser Klippe liegen zwei [Goldene Manasteine].\kIm Moment kommst du nicht an sie heran.\e
+3 = Rückblick auf [Fähigkeit 1]:\kDrückst du die Richtungstaste zweimal, kannst du sprinten.\kRückblick auf [Fähigkeit 2]:\kMit der Feuertaste schießt du zwei Feuerbälle.\e
+4 = Du hast [Galeriebuch #3] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk017]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Pass auf deinen Kopf auf!\e
+[tk018]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk019]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Wer ins Wasser fällt, hat verloren!\kGehe sehr vorsichtig vor.\e
+[tk020]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Die Tür öffnet sich, wenn alle Schalter gedrückt sind.\e
+[tk021]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk022]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Mit dem [Wandsprung] kommst du höher hinaus.\kDrücke die Sprungtaste an einer Wand, um einen Wandsprung auszuführen.\e
+[tk023]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Hier geht es zum Boss-Raum.\kMach dich bereit für den Kampf!\e
+[tk024]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk025]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk026]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk027]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk028]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Einer dieser [Manasteine] ist eine Fälschung.\kWenn du genau hinsiehst, erkennst du den Unterschied.\e
+[tk029]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk030]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk031]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Die richtige Antwort ist [NNY].\kDenk darüber nach.\e
+[tk032]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Mit der [Wolke] kommst du durch dieses Tor.\kWenn du sie hast, drücke beim Springen [Unten], um dich zu verwandeln.\kSo tarnst du dich auch vor Feinden.\e
+[tk033]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk034]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk035]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk036]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Jetzt kannst du dich als [Wolke] tarnen.\kDrücke beim Springen [Unten], um dich zu verwandeln.\kDie Rückverwandlung dauert, setze sie also mit Bedacht ein.\e
+[tk037]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Die [HenaHena] zittern.\kDiese Tür öffnet sich, wenn sie zerstört sind.\kFeuer schadet ihnen nicht...\e
+[tk038]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = ↑ Labyrinth-Ausgang.\e
+3 = Du hast [Galeriebuch #4] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk039]
+0 = Spiel speichern?\w
+1 = Spiel gespeichert.\e
+2 = Dieser Weg ist für Anfänger.\e
+[tk040]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Rückblick auf [Fähigkeit 1]:\kDrückst du die Richtungstaste zweimal, kannst du sprinten.\e
+3 = Rückblick auf [Fähigkeit 2]:\kMit der Feuertaste schießt du zwei Feuerbälle.\e
+4 = Rückblick auf [Fähigkeit 3]:\kDrücke die Sprungtaste an einer Wand, um einen Wandsprung auszuführen.\e
+5 = Rückblick auf [Fähigkeit 4]:\kDrücke beim Springen [Unten], um dich in eine Wolke zu verwandeln.\kDie Rückverwandlung dauert, setze sie also mit Bedacht ein.\e
+6 = Rückblick auf [Fähigkeit 4b]:\kMit der [Wolke] kommst du durch dieses Tor.\kWenn du sie hast, drücke beim Springen [Unten], um dich zu verwandeln.\kSo tarnst du dich auch vor Feinden.\e
+7 = Du hast [Galeriebuch #5] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk041]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk042]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Dieser rote Klumpen heißt [Boyo-Boyo].\kSpringst du darauf, hüpfst du sehr hoch!\kMit den Pfeiltasten kannst du außerdem deine Flugbahn ändern.\kSei vorsichtig, wenn du dich näherst.\e
+[tk043]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Versuch es mit der [Wolke].\e
+[tk044]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Nutze die [Wolke], Luke...\e
+[tk045]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Es ist zwecklos, selbst wenn du drückst.\e
+3 = Du hast [Galeriebuch #6] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk046]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Dieser harte Block heißt [Goti-goti].\kOhne genug Feuerkraft kannst du ihn nicht zerstören.\e
+[tk047]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Tipp: Nutze die [Wolke].\e
+[tk048]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Der [Dodo] verschwindet, wenn du auf ihn schießt.\kAm verwundbarsten ist er, während er wieder auftaucht.\kNutze diese Gelegenheit, um ihn zu besiegen!\e
+[tk049]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Ich schlage vor, du probierst die [Wolke].\e
+[tk050]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Versuch es mal mit der [Wolke].\e
+[tk051]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Dieses runde Ding heißt [GoroGoro].\kWenn du darauf schießt, rollt es umher.\e
+[tk052]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Dort oben ist etwas.\kMit der [Fledermaus] kommst du wohl hinauf.\kÜbrigens...\kDrückst du beim Springen nach oben, verwandelst du dich.\kFlieg, indem du die Sprungtaste antippst!\e
+[tk053]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Versuche nicht, den Raum dort oben per Sprung zu erreichen. Es klappt einfach nicht.\kAber mit der [Fledermaus]...\kÜbrigens.\kDrückst du beim Springen nach oben, verwandelst du dich.\kFlieg, indem du die Sprungtaste antippst!\e
+[tk054]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Versuch hier die [Wolke]..\e
+[tk055]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Versuch es mit der [Wolke].\e
+[tk056]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+2 = Nutze in diesem Raum den Gegner zu deinem Vorteil.\e
+[tk057]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Ein Tipp: [Wolke].\e
+3 = Du hast [Galeriebuch #7] gefunden!\kSieh im OPTIONEN-Menü nach, wenn du das Spiel beendet hast.\kSammle alle sieben!\e
+[tk058]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Ein Tipp: [Wolke].\e
+[tk059]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Akuji kann sich jetzt in eine [Fledermaus] verwandeln!\kDrücke beim Springen die Taste [Oben], um dich zu verwandeln.\kTippe wiederholt die [Sprung]-Taste, um zu fliegen.\kAkuji bleibt getarnt, bis er gegen eine Wand stößt.\e
+3 = Akujis Feuerkraft lädt sich auf, solange die [Feuer]-Taste gedrückt ist.\kVoll aufgeladen kann Akuji eine mächtige Flamme abfeuern.\kSie [durchschlägt Gegner und zerstört bestimmte Objekte].\e
+[tk060]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Ein Tipp: [Wolke].\e
+[tk061]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = Die Tür öffnet sich, wenn alle Gegner vernichtet sind.\kAber es nützt nichts, wenn du sie nicht in einer bestimmten Reihenfolge besiegst!\e
+[tk062]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Hinter dieser Tür wartet der [Held].\kDie Stunde der Abrechnung ist gekommen!\e
+[tk063]
+0 = Der [Held] hat dich gefangen! Du musst deine [9 Kräfte] finden, um zu entkommen!\e
+1 = Das sind [Manasteine].\kWenn du genug davon sammelst, wächst deine Lebensanzeige.\e
+2 = Drückst du zweimal in eine Richtung, kannst du [sprinten].\kProbier es gleich aus!\e
+3 = Das sind [Manasteine].\kSie sind nicht mehr hier...\e
+[tk064]
+0 = Spiel speichern?\w
+1 = Speichern abgeschlossen.\e
+[tk065]
+0 = Willst du wirklich speichern?\w
+1 = Erfolgreich gespeichert.\e
+2 = Du kannst dich jetzt in eine [Fledermaus] verwandeln!\kDrücke beim Springen die Taste [Oben], um dich zu verwandeln.\kTippe wiederholt die [Sprung]-Taste, um zu fliegen.\kDu bleibst getarnt, bis du gegen eine Wand stößt.\eDeine Feuerkraft lädt sich auf, solange die [Feuer]-Taste gedrückt ist.\kVoll aufgeladen kannst du eine mächtige Flamme abfeuern.\kSie durchschlägt Gegner und zerstört bestimmte Objekte.\e

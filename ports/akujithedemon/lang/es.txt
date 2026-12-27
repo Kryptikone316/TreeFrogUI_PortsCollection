@@ -1,0 +1,328 @@
+@code es
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NUEVO JUEGO
+CONTINUE = CONTINUAR
+OPTION = OPCIONES
+EXIT = SALIR
+- OPTION - = - OPCIONES -
+GAME LEVEL = DIFICULTAD
+SE VOLUME = VOLUMEN EFECTOS
+MUSIC VOLUME = VOLUMEN MÚSICA
+LANGUAGE = IDIOMA
+GALLERY = GALERÍA
+ON = SÍ
+OFF = NO
+EASY = FÁCIL
+NORMAL = NORMAL
+HARD = DIFÍCIL
+TIME = TIEMPO
+MANA = MANA
+---- RESULT ---- = ---- RESULTADO ----
+RESET = REINICIAR
+Yes = Sí
+No = No
+[%s] is discovered! = ¡[%s] descubierto!
+Firing = Disparo
+Fire Plus = Fuego+
+Charging = Carga
+Hi-Jumping = Salto alto
+Dashing = Carrera
+Wall Jumping = Salto en pared
+Cloud = Nube
+Bat = Murciélago
+A Demon ruled this land... = Un demonio gobernaba esta tierra...
+his name was Akuji. = su nombre era Akuji.
+Akuji liked mischief... = A Akuji le gustaban las travesuras...
+This troubled the people! = ¡Eso preocupaba a la gente!
+Then, one day, a great hero = Entonces, un día, un gran héroe
+visited this country.. = visitó este país..
+After much fighting, Akuji = Tras mucho combatir, Akuji
+was defeated by this Hero. = fue derrotado por el Héroe.
+The Hero was praised through = El Héroe fue alabado en toda
+-out the land and became King. = la tierra y llegó a ser rey.
+Akuji's powers were sealed = Los poderes de Akuji fueron
+into nine stones.... = sellados en nueve piedras....
+And he was banished into a = Y fue desterrado a un oscuro
+dark Labyrinth. = Laberinto.
+Anyways. = Sin embargo...
+In order for Akuji to = ¡Para que Akuji se vengue del
+have his revenge on the hero = héroe, debe hallar sus nueve
+He must find his nine powers = poderes en este laberinto
+in this underground labyrinth! = subterráneo!
+Light covered Akuji as = La luz envolvió a Akuji cuando
+he broke the last seal... = rompió el último sello...
+He's transforming back! = ¡Está volviendo a su forma!
+What's going on?!? = ¡¿Qué está pasando?!
+His horns are all that grew..! = ¡Solo le crecieron los cuernos..!
+Akuji learned a lesson. = Akuji aprendió la lección.
+Disgusted, he decides to = Asqueado, decide no volver
+not cause mischief anymore. = a hacer travesuras.
+JUMP BUTTON = BOTÓN DE SALTO
+FIRE BUTTON = BOTÓN DE FUEGO
+[tk001]
+0 = ¡El [Héroe] te ha capturado! ¡Debes encontrar tus [9 Poderes] para escapar!\e
+1 = Estas son [Piedras de Maná].\kSi reúnes suficientes, aumentará tu barra de vida.\e
+2 = Si pulsas dos veces una dirección, podrás hacer una [Carrera].\k¡Pruébalo ahora mismo!\e
+3 = Estas son [Piedras de Maná].\kYa no están aquí...\e
+4 = Necesitas rango "S" para abrir esta puerta.\e
+[tk002]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+2 = Si hablas con la [Estatua del Diablo], podrás guardar tu partida.\kDeberías guardar, porque más adelante hay peligro.\e
+[tk003]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+2 = A los ojos verdes los llaman [Herohero].\kNo podrás pasar junto a ellos sin cierto objeto...\e
+3 = Ahora puedes disparar con la tecla de Fuego.\kAl derrotar a un enemigo, a veces suelta un [Objeto de Curación].\e
+4 = Puedes ajustar el salto soltando el botón antes.\e
+[tk004]
+0 = ¿Guardar?\w
+1 = Tu partida se ha guardado.\e
+2 = ¡Has encontrado el [Libro de Galería #1]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk005]
+0 = ¿Guardar tu progreso?\w
+1 = Datos guardados.\e
+2 = Más adelante hay un jefe.\kAsegúrate de guardar tu partida.\e
+[tk006]
+0 = ¿Guardar aquí?\w
+1 = La partida se ha guardado.\e
+2 = ¡Tu [Poder de Salto] ha aumentado!\kAhora puedes explorar zonas que no habías visto.\e
+[tk007]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+[tk008]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+2 = Este bloque duro se llama [Gashi-gashi].\kNo podrás romperlo sin suficiente potencia de fuego.\e
+[tk009]
+0 = ¿Guardar partida?\w
+1 = Listo. Guardado completo.\e
+2 = La puerta está cerrada, como ves.\kTiene que haber un [Interruptor] por aquí.\e
+[tk010]
+0 = ¿Guardar partida?\w
+1 = Partida guardada.\e
+2 = ¡Has encontrado el [Libro de Galería #2]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk011]
+0 = ¿Guardar partida?\w
+1 = Hecho.\e
+2 = Este bulto azul se llama [Poyo-Poyo].\k¡Si saltas sobre él, rebotarás muy alto!\e
+[tk012]
+0 = ¿Guardar tu progreso?\w
+1 = ¡Hecho!\e
+2 = Este bulto azul se llama [Poyo-Poyo].\k¡Si saltas sobre él, rebotarás muy alto!\kTambién puedes cambiar tu trayectoria con las flechas.\kEso sí, si lo haces en el momento justo.\e
+[tk013]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = ¡Tu [Poder de Fuego] ha aumentado!\kTu fuego llega más lejos y ahora es el doble de fuerte.\e
+[tk014]
+0 = ¿Guardar progreso?\w
+1 = Terminado.\e
+2 = Se encenderá una llama si aplicas fuego al [Candelabro].\kCuando todos estén encendidos...\e
+[tk015]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+[tk016]
+0 = ¿Guardar partida?\w
+1 = Tu partida se ha guardado.\e
+2 = En lo alto de este acantilado hay dos [Piedras de Maná Doradas].\kPor ahora no podrás alcanzarlas.\e
+3 = Repaso de la [Habilidad 1]:\kPuedes hacer una Carrera si pulsas dos veces la dirección.\kRepaso de la [Habilidad 2]:\kCon el botón de fuego lanzas dos bolas de fuego.\e
+4 = ¡Has encontrado el [Libro de Galería #3]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk017]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = ¡Cuidado con la cabeza!\e
+[tk018]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk019]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = ¡Si caes al agua, se acabó el juego!\kVe con mucho cuidado.\e
+[tk020]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = La puerta se abrirá si pulsas todos los interruptores.\e
+[tk021]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk022]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Con el [Salto en pared] podrás subir más alto.\kPulsa el botón de salto al tocar una pared para hacer un salto en pared.\e
+[tk023]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Por aquí se va a la sala del jefe.\k¡Prepárate para el combate!\e
+[tk024]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk025]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk026]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk027]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk028]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Una de estas [Piedras de Maná] es falsa.\kSi te fijas bien, notarás la diferencia.\e
+[tk029]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk030]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk031]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = La respuesta correcta es [NNY].\kPiénsalo.\e
+[tk032]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Podrás pasar esta verja con la [Nube].\kCuando la tengas, pulsa [Abajo] mientras saltas para transformarte.\kAsí también te camuflarás de los enemigos.\e
+[tk033]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk034]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk035]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk036]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Ahora puedes disfrazarte de [Nube].\kPulsa [Abajo] mientras saltas para transformarte.\kVolver a la forma normal lleva tiempo, así que úsalo con cuidado.\e
+[tk037]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Los [HenaHena] tiemblan.\kEsta puerta se abrirá cuando los destruyas.\kEl fuego no les hace daño...\e
+[tk038]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = ↑ Salida del laberinto.\e
+3 = ¡Has encontrado el [Libro de Galería #4]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk039]
+0 = ¿Guardar partida?\w
+1 = Partida guardada.\e
+2 = Este camino es para principiantes.\e
+[tk040]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Repaso de la [Habilidad 1]:\kPuedes hacer una Carrera si pulsas dos veces la dirección.\e
+3 = Repaso de la [Habilidad 2]:\kCon el botón de fuego lanzas dos bolas de fuego.\e
+4 = Repaso de la [Habilidad 3]:\kPulsa el botón de salto al tocar una pared para hacer un salto en pared.\e
+5 = Repaso de la [Habilidad 4]:\kPulsa [Abajo] mientras saltas para transformarte en nube.\kVolver a la forma normal lleva tiempo, así que úsalo con cuidado.\e
+6 = Repaso de la [Habilidad 4b]:\kPodrás pasar esta verja con la [Nube].\kCuando la tengas, pulsa [Abajo] mientras saltas para transformarte.\kAsí también te camuflarás de los enemigos.\e
+7 = ¡Has encontrado el [Libro de Galería #5]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk041]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk042]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Este bulto rojo se llama [Boyo-Boyo].\k¡Si saltas sobre él, rebotarás muy alto!\kTambién puedes cambiar tu trayectoria con las flechas.\kTen cuidado al acercarte.\e
+[tk043]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Prueba a usar la [Nube].\e
+[tk044]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Usa la [Nube], Luke...\e
+[tk045]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Es inútil, aunque empujes.\e
+3 = ¡Has encontrado el [Libro de Galería #6]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk046]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Este bloque duro se llama [Goti-goti].\kNo podrás romperlo sin suficiente potencia de fuego.\e
+[tk047]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Pista: usa la [Nube].\e
+[tk048]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = El [Dodo] desaparece si le disparas.\kEs más vulnerable mientras reaparece.\k¡Aprovecha para acabar con él!\e
+[tk049]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Te sugiero probar la [Nube].\e
+[tk050]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Date una oportunidad con la [Nube].\e
+[tk051]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Esta cosa redonda se llama [GoroGoro].\kSi le disparas, rodará de un lado a otro.\e
+[tk052]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Hay algo allí arriba.\kSeguramente llegues si tienes el [Murciélago].\kPor cierto...\kSi pulsas arriba mientras saltas, te transformarás.\k¡Vuela pulsando repetidamente el botón de salto!\e
+[tk053]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = No intentes llegar a esa sala de arriba saltando. Simplemente no funciona.\kPero con el [Murciélago]...\kPor cierto.\kSi pulsas arriba mientras saltas, te transformarás.\k¡Vuela pulsando repetidamente el botón de salto!\e
+[tk054]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Prueba aquí la [Nube]..\e
+[tk055]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Prueba a usar la [Nube].\e
+[tk056]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+2 = Usa al enemigo a tu favor en esta sala.\e
+[tk057]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Una pista: [Nube].\e
+3 = ¡Has encontrado el [Libro de Galería #7]!\kMíralo en la pantalla OPCIONES cuando termines el juego.\k¡Reúne los siete!\e
+[tk058]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Una pista: [Nube].\e
+[tk059]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = ¡Akuji ha adquirido la habilidad de transformarse en [Murciélago]!\kPulsa la tecla [Arriba] mientras saltas para transformarte.\kPulsa repetidamente la tecla [Salto] para volar.\kAkuji seguirá disfrazado hasta que choque con una pared.\e
+3 = El poder de fuego de Akuji se carga mientras mantienes la tecla [Fuego].\kCon la carga al máximo, Akuji lanza una poderosa llamarada.\kTambién [atraviesa enemigos y rompe ciertos objetos].\e
+[tk060]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Una pista: [Nube].\e
+[tk061]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = La puerta se abrirá si eliminas a todos los enemigos.\k¡Pero de nada sirve si no los derrotas en un orden concreto!\e
+[tk062]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = Más allá se encuentra el [Héroe].\k¡Ha llegado la hora de rendir cuentas!\e
+[tk063]
+0 = ¡El [Héroe] te ha capturado! ¡Debes encontrar tus [9 Poderes] para escapar!\e
+1 = Estas son [Piedras de Maná].\kSi reúnes suficientes, aumentará tu barra de vida.\e
+2 = Si pulsas dos veces una dirección, podrás hacer una [Carrera].\k¡Pruébalo ahora mismo!\e
+3 = Estas son [Piedras de Maná].\kYa no están aquí...\e
+[tk064]
+0 = ¿Guardar partida?\w
+1 = Guardado completo.\e
+[tk065]
+0 = ¿Seguro que quieres guardar?\w
+1 = Guardado correcto.\e
+2 = ¡Has adquirido la habilidad de transformarte en [Murciélago]!\kPulsa la tecla [Arriba] mientras saltas para transformarte.\kPulsa repetidamente la tecla [Salto] para volar.\kSeguirás disfrazado hasta que choques con una pared.\eTu poder de fuego se carga mientras mantienes la tecla [Fuego].\kCon la carga al máximo, puedes lanzar una poderosa llamarada.\kTambién atraviesa enemigos y rompe ciertos objetos.\e

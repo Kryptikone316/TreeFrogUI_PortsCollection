@@ -1,0 +1,266 @@
+[tk001]
+0 = The [Hero] has captured you!\nYou must find your [9 Powers] \n in order to escape!\e
+1 = These are [Mana Stones].\k Collecting enough of these can \n increase your life meter.\e
+2 = If you push 2x in a direction,\n Then you can [Dash]. \k Try using it right away! \e
+3 = These are [Mana Stones].\k They're no longer here...\e
+4 = You need an "S" ranking to open \n this door. \e
+[tk002]
+0 = Save Game?\w
+1 = Your game has been saved. \e
+2 = If you talk to the [Devil Statue],\n then you can Save your game. \k You should save your game\n since it's dangerous up ahead. \e
+[tk003]
+0 = Save your game? \w
+1 = Your game has been saved. \e
+2 = The green eyes are called \n [Herohero].\k You can't get past them\n without a certain item...\e
+3 = You can now shoot using the Fire key. \k When you defeat an enemy, it will  \n sometimes drop a [Recovery Item].\e
+4 = You can fine-tune your jump if \n you let go of the button earlier.\e
+[tk004]
+0 = Wanna Save? \w
+1 = Your game has been saved. \e
+2 = You found [Gallery Book #1]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk005]
+0 = Save your progress? \w
+1 = Data Saved. \e
+2 = There's a boss up ahead.\k Make sure to save your game. \e
+[tk006]
+0 = Save here?\w
+1 = The game has been saved.\e
+2 = [Jump Power] has increased! \k You can now explore areas\n that you haven't seen before.\e
+[tk007]
+0 = Save game?\w
+1 = Your game has been saved. \e
+[tk008]
+0 = Save Game?\w
+1 = Your game has been saved. \e
+2 = This hard block \nis called [Gashi-gashi].\k You can't break it \n without sufficient firepower.\e
+[tk009]
+0 = Save your game? \w
+1 = OK. Save Complete.\e
+2 = The door's locked, as you can see.\k A [Switch] \n must be in here somewhere. \e
+[tk010]
+0 = Save Game?\w
+1 = Game Saved. \e
+2 = You found [Gallery Book #2]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk011]
+0 = Save your game? \w
+1 = Done. \e
+2 = This blue blob is called\n a [Poyo-Poyo]. \k If you jump on top of it \n you can bounce very high!\e
+[tk012]
+0 = Save your progress? \w
+1 = Done! \e
+2 = This blue blob is called\n a [Poyo-Poyo]. \k If you jump on top of it \n you can bounce very high!\k You can also change\n your trajectory with the arrow keys. \k That is, if you time it just right.\e
+[tk013]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Your [Fire Power] has increased!\k Your fire can travel further \n and is now twice as strong.\e
+[tk014]
+0 = Save Progress?\w
+1 = Finished. \e
+2 = A flame will light up if fire \n is applied to the [Candle Holder]. \k When all of them are lit...\e
+[tk015]
+0 = Save game?\w
+1 = Your game has been saved. \e
+[tk016]
+0 = Save game?\w
+1 = Your game has been saved. \e
+2 = On the top of this cliff\n there are two [Golden Mana Stones].\k You won't be able to reach \n them right now.\e
+3 = Review of [Ability 1]:\k You can do a Dash  \n if the Direction Key is pushed twice.\k Review of [Ability 2]: \k Dual fireballs can be shot out \n by pressing the fire button. \e
+4 = You found [Gallery Book #3]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk017]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Watch your head!\e
+[tk018]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk019]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = If you fall in the water, it's game over! \k Tread very carefully.\e
+[tk020]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = The door will open if all switches\n are pushed.\e
+[tk021]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk022]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = You can climb higher with the \n[Wall Jump].\k Press the jump button while touching \n a wall to perform a wall jump. \e
+[tk023]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = This way to the Boss room.\k Let's get ready to rumble! \e
+[tk024]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk025]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk026]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk027]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk028]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = One of these [Mana Stones]\n are a fake.\kIf you look closely enough then \n you can spot the difference. \e
+[tk029]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk030]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk031]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = The correct answer is [NNY].\k Think about it.\e
+[tk032]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = You can pass this gate\n with the [Cloud].\k When you have it, push [Down]\n while jumping to transform.\k This will also disguise you\n from enemies.\e
+[tk033]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk034]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk035]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk036]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = You can now be disguised\n as a [Cloud].\k Press [Down] while jumping \n to transform.\kSince it takes time to transform\n back, use it carefully.\e
+[tk037]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = The [HenaHena] tremble. \kThis door will open when they \n are destroyed. \k Fire will not harm them... \e
+[tk038]
+0 = Z[uµÜ·©H\w
+1 = Z[u®¹µÜµ½B\e
+2 = Î Labyrinth exit. \e
+3 = You found [Gallery Book #4]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk039]
+0 = Save Game?\w
+1 = Game Saved. \e
+2 = This way's for beginners. \e
+[tk040]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Review of [Ability 1]:\k You can do a Dash  \n if the Direction Key is pushed twice.\e
+3 = Review of [Ability 2]:\k Dual fireballs can be shot out \n by pressing the fire button. \e
+4 = Review of [Ability 3]:\k Press the jump button while touching \n a wall to perform a wall jump. \e
+5 = Review of [Ability 4]:\k Press [Down] while jumping \n to transform into a cloud. \kSince it takes time to transform\n back, use it carefully.\e
+6 = Review of [Ability 4b]: \kYou can pass this gate\n with the [Cloud].\k When you have it, push [Down]\n while jumping to transform.\k This will also disguise you\n from enemies.\e
+7 = You found [Gallery Book #5]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk041]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk042]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = This red blob is called \n a [Boyo-Boyo]. \k If you jump on top of it \n you can bounce very high!\k You can also change\n your trajectory with the arrow keys. \kbe careful while approaching it.\e
+[tk043]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Try using the [Cloud].\e
+[tk044]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Use the [Cloud], Luke...\e
+[tk045]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = It's useless, even if you push. \e
+3 = You found [Gallery Book #6]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk046]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = This hard block \nis called [Goti-goti].\k You can't break it \n without sufficient firepower.\e
+[tk047]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Hint:  Use the [Cloud]. \e
+[tk048]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = The [Dodo] will disappear if\n you shoot at it. \k it's most vurnerable while \n it's still reappearing.\k Use that chance to kill it!\e
+[tk049]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = I suggest you try the [Cloud].\e
+[tk050]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Give the [Cloud] a shot.\e
+[tk051]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = This round thing is called\n [GoroGoro].\kIt can be rolled around \nif you fire on it.\e
+[tk052]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = There's something up there. \k You can probably reach it\n if you've obtained the [Bat].\kBy the way... \kIf you press Up while jumping,\n you will transform.\kFly by tapping the jump button! \e
+[tk053]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = Don't try to get to that room \nup there by jumping.\nIt just won't work. \kIf you had the [Bat], though... \kBy the way. \kIf you press Up while jumping,\n you will transform.\kFly by tapping the jump button! \e
+[tk054]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = Try the [Cloud] here..\e
+[tk055]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Try using the [Cloud].\e
+[tk056]
+0 = Save your game? \w
+1 = Save Complete.\e
+2 = Try using the enemy to your \n advantage in this room.\e
+[tk057]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = A hint is [Cloud].\e
+3 = You found [Gallery Book #7]!\k Check on the OPTION screen \n after you finish the game. \k Collect all seven! \e
+[tk058]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = A hint is [Cloud].\e
+[tk059]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = Akuji has acquired the ability to \ntransform into a [Bat]! \kPress the [Up] key while jumping\nto perform the transformation.\kRepeatedly tap the [Jump] key to fly. \kAkuji will remain disguised until he\nhits a wall.\e
+3 = Akuji's fire power can be charged as\nthe [Fire] key is held down.\kWhen charged to the maximum,\nAkuji can fire a powerful flame.\kIt can also [penetrate enemies and\nbreak certain types of objects].\e
+[tk060]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = A hint is [Cloud].\e
+[tk061]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = [1] \e
+3 = [2] \e
+4 = [3] \e
+5 = [4] \e
+6 = [5] \e
+7 = The door will open if all \nenemies are annihilated.\kBut, it's useless if you don't\ndefeat them in a certain order! \e
+[tk062]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = Beyond here lies the [Hero].\kThe hour of reckoning is upon you!\e
+[tk063]
+0 = The [Hero] has captured you!\nYou must find your [9 Powers] \n in order to escape!\e
+1 = These are [Mana Stones].\k Collecting enough of these can \n increase your life meter.\e
+2 = If you push 2x in a direction,\n Then you can [Dash]. \k Try using it right away! \e
+3 = These are [Mana Stones].\k They're no longer here...\e
+[tk064]
+0 = Save your game? \w
+1 = Save Complete.\e
+[tk065]
+0 = Are you sure you want to save?\w
+1 = Save successful.\e
+2 = You have acquired the ability to\ntransform into a [Bat]! \kPress the [Up] key while jumping\nto perform the transformation.\kRepeatedly tap the [Jump] key to fly. \kYou will remain disguised until you \nhit a wall. \eYour fire power can be charged as \nthe [Fire] key is held down.\kWhen charged to the maximum,\nYou can fire a powerful flame.\kIt can also penetrate enemies and \nbreak certain types of objects. \e

@@ -1,0 +1,328 @@
+@code pt_BR
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NOVO JOGO
+CONTINUE = CONTINUAR
+OPTION = OPÇÕES
+EXIT = SAIR
+- OPTION - = - OPÇÕES -
+GAME LEVEL = DIFICULDADE
+SE VOLUME = VOLUME DOS EFEITOS
+MUSIC VOLUME = VOLUME DA MÚSICA
+LANGUAGE = IDIOMA
+GALLERY = GALERIA
+ON = LIG
+OFF = DESL
+EASY = FÁCIL
+NORMAL = NORMAL
+HARD = DIFÍCIL
+TIME = TEMPO
+MANA = MANA
+---- RESULT ---- = ---- RESULTADO ----
+RESET = REINICIAR
+Yes = Sim
+No = Não
+[%s] is discovered! = [%s] descoberto!
+Firing = Tiro
+Fire Plus = Fogo+
+Charging = Carga
+Hi-Jumping = Pulo alto
+Dashing = Corrida
+Wall Jumping = Pulo na parede
+Cloud = Nuvem
+Bat = Morcego
+A Demon ruled this land... = Um demônio governava esta terra...
+his name was Akuji. = seu nome era Akuji.
+Akuji liked mischief... = Akuji gostava de travessuras...
+This troubled the people! = Isso preocupava o povo!
+Then, one day, a great hero = Então, um dia, um grande herói
+visited this country.. = visitou este país..
+After much fighting, Akuji = Depois de muita luta, Akuji
+was defeated by this Hero. = foi derrotado pelo Herói.
+The Hero was praised through = O Herói foi aclamado em toda
+-out the land and became King. = a terra e se tornou rei.
+Akuji's powers were sealed = Os poderes de Akuji foram
+into nine stones.... = selados em nove pedras....
+And he was banished into a = E ele foi banido para um
+dark Labyrinth. = Labirinto sombrio.
+Anyways. = Enfim...
+In order for Akuji to = Para que Akuji se vingue do
+have his revenge on the hero = herói, ele precisa encontrar seus
+He must find his nine powers = nove poderes neste labirinto
+in this underground labyrinth! = subterrâneo!
+Light covered Akuji as = A luz envolveu Akuji quando
+he broke the last seal... = ele quebrou o último selo...
+He's transforming back! = Ele está voltando ao normal!
+What's going on?!? = O que está acontecendo?!?
+His horns are all that grew..! = Só os chifres dele cresceram..!
+Akuji learned a lesson. = Akuji aprendeu uma lição.
+Disgusted, he decides to = Enojado, ele decide não
+not cause mischief anymore. = fazer mais travessuras.
+JUMP BUTTON = BOTÃO DE PULO
+FIRE BUTTON = BOTÃO DE FOGO
+[tk001]
+0 = O [Herói] capturou você! Você precisa encontrar seus [9 Poderes] para escapar!\e
+1 = Estas são [Pedras de Mana].\kColetar o bastante delas aumenta sua barra de vida.\e
+2 = Se apertar 2x numa direção, você faz uma [Corrida].\kExperimente agora mesmo!\e
+3 = Estas são [Pedras de Mana].\kElas não estão mais aqui...\e
+4 = Você precisa do rank "S" para abrir esta porta.\e
+[tk002]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+2 = Fale com a [Estátua do Diabo] para salvar seu jogo.\kSalve seu jogo, pois mais à frente é perigoso.\e
+[tk003]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+2 = Os olhos verdes se chamam [Herohero].\kVocê não passa por eles sem um certo item...\e
+3 = Agora você pode atirar com a tecla de Fogo.\kAo derrotar um inimigo, ele às vezes solta um [Item de Recuperação].\e
+4 = Você controla o pulo soltando o botão mais cedo.\e
+[tk004]
+0 = Salvar?\w
+1 = Seu jogo foi salvo.\e
+2 = Você achou o [Livro da Galeria nº 1]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk005]
+0 = Salvar seu progresso?\w
+1 = Dados salvos.\e
+2 = Há um chefe mais à frente.\kNão deixe de salvar seu jogo.\e
+[tk006]
+0 = Salvar aqui?\w
+1 = O jogo foi salvo.\e
+2 = Seu [Poder de Pulo] aumentou!\kAgora você pode explorar áreas que ainda não viu.\e
+[tk007]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+[tk008]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+2 = Este bloco duro se chama [Gashi-gashi].\kVocê não consegue quebrá-lo sem poder de fogo suficiente.\e
+[tk009]
+0 = Salvar o jogo?\w
+1 = OK. Salvamento concluído.\e
+2 = A porta está trancada, como você pode ver.\kDeve haver um [Interruptor] por aqui.\e
+[tk010]
+0 = Salvar o jogo?\w
+1 = Jogo salvo.\e
+2 = Você achou o [Livro da Galeria nº 2]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk011]
+0 = Salvar o jogo?\w
+1 = Pronto.\e
+2 = Esta gosma azul se chama [Poyo-Poyo].\kSe pular em cima dela, você quica bem alto!\e
+[tk012]
+0 = Salvar seu progresso?\w
+1 = Pronto!\e
+2 = Esta gosma azul se chama [Poyo-Poyo].\kSe pular em cima dela, você quica bem alto!\kVocê também pode mudar sua trajetória com as setas.\kIsto é, se acertar o tempo.\e
+[tk013]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Seu [Poder de Fogo] aumentou!\kSeu fogo vai mais longe e agora é duas vezes mais forte.\e
+[tk014]
+0 = Salvar progresso?\w
+1 = Concluído.\e
+2 = Uma chama acende se você atingir o [Candelabro] com fogo.\kQuando todos estiverem acesos...\e
+[tk015]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+[tk016]
+0 = Salvar o jogo?\w
+1 = Seu jogo foi salvo.\e
+2 = No topo deste penhasco há duas [Pedras de Mana Douradas].\kPor enquanto você não consegue alcançá-las.\e
+3 = Revisão da [Habilidade 1]:\kVocê faz uma Corrida apertando a direção duas vezes.\kRevisão da [Habilidade 2]:\kO botão de fogo lança duas bolas de fogo.\e
+4 = Você achou o [Livro da Galeria nº 3]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk017]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Cuidado com a cabeça!\e
+[tk018]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk019]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Se cair na água, é fim de jogo!\kAnde com muito cuidado.\e
+[tk020]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = A porta abre se todos os interruptores forem pressionados.\e
+[tk021]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk022]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Com o [Pulo na parede] você sobe mais alto.\kAperte o botão de pulo tocando uma parede para fazer um pulo na parede.\e
+[tk023]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Por aqui fica a sala do chefe.\kPrepare-se para a luta!\e
+[tk024]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk025]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk026]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk027]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk028]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Uma destas [Pedras de Mana] é falsa.\kSe olhar bem de perto, você nota a diferença.\e
+[tk029]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk030]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk031]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = A resposta certa é [NNY].\kPense nisso.\e
+[tk032]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Você passa por este portão com a [Nuvem].\kQuando a tiver, aperte [Baixo] durante o pulo para se transformar.\kIsso também disfarça você dos inimigos.\e
+[tk033]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk034]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk035]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk036]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Agora você pode se disfarçar de [Nuvem].\kAperte [Baixo] durante o pulo para se transformar.\kVoltar ao normal leva tempo, então use com cuidado.\e
+[tk037]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Os [HenaHena] tremem.\kEsta porta abre quando eles forem destruídos.\kO fogo não os machuca...\e
+[tk038]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = ↑ Saída do labirinto.\e
+3 = Você achou o [Livro da Galeria nº 4]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk039]
+0 = Salvar o jogo?\w
+1 = Jogo salvo.\e
+2 = Este caminho é para iniciantes.\e
+[tk040]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Revisão da [Habilidade 1]:\kVocê faz uma Corrida apertando a direção duas vezes.\e
+3 = Revisão da [Habilidade 2]:\kO botão de fogo lança duas bolas de fogo.\e
+4 = Revisão da [Habilidade 3]:\kAperte o botão de pulo tocando uma parede para fazer um pulo na parede.\e
+5 = Revisão da [Habilidade 4]:\kAperte [Baixo] durante o pulo para virar uma nuvem.\kVoltar ao normal leva tempo, então use com cuidado.\e
+6 = Revisão da [Habilidade 4b]:\kVocê passa por este portão com a [Nuvem].\kQuando a tiver, aperte [Baixo] durante o pulo para se transformar.\kIsso também disfarça você dos inimigos.\e
+7 = Você achou o [Livro da Galeria nº 5]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk041]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk042]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Esta gosma vermelha se chama [Boyo-Boyo].\kSe pular em cima dela, você quica bem alto!\kVocê também pode mudar sua trajetória com as setas.\kTenha cuidado ao se aproximar.\e
+[tk043]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Tente usar a [Nuvem].\e
+[tk044]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Use a [Nuvem], Luke...\e
+[tk045]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = É inútil, mesmo empurrando.\e
+3 = Você achou o [Livro da Galeria nº 6]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk046]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Este bloco duro se chama [Goti-goti].\kVocê não consegue quebrá-lo sem poder de fogo suficiente.\e
+[tk047]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Dica: use a [Nuvem].\e
+[tk048]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = O [Dodo] some se você atirar nele.\kEle fica mais vulnerável enquanto reaparece.\kAproveite para acabar com ele!\e
+[tk049]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Sugiro que tente a [Nuvem].\e
+[tk050]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Dê uma chance à [Nuvem].\e
+[tk051]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Esta coisa redonda se chama [GoroGoro].\kEla rola se você atirar nela.\e
+[tk052]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Tem algo lá em cima.\kVocê provavelmente chega lá se tiver o [Morcego].\kA propósito...\kSe apertar para cima durante o pulo, você se transforma.\kVoe apertando o botão de pulo repetidamente!\e
+[tk053]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Não tente chegar àquela sala lá em cima pulando. Simplesmente não funciona.\kMas com o [Morcego]...\kA propósito.\kSe apertar para cima durante o pulo, você se transforma.\kVoe apertando o botão de pulo repetidamente!\e
+[tk054]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Tente a [Nuvem] aqui..\e
+[tk055]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Tente usar a [Nuvem].\e
+[tk056]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+2 = Use o inimigo a seu favor nesta sala.\e
+[tk057]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Uma dica: [Nuvem].\e
+3 = Você achou o [Livro da Galeria nº 7]!\kVeja na tela OPÇÕES depois de terminar o jogo.\kColete os sete!\e
+[tk058]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Uma dica: [Nuvem].\e
+[tk059]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Akuji adquiriu a habilidade de se transformar em [Morcego]!\kAperte a tecla [Cima] durante o pulo para se transformar.\kAperte a tecla [Pulo] repetidamente para voar.\kAkuji fica disfarçado até bater numa parede.\e
+3 = O fogo de Akuji carrega enquanto a tecla [Fogo] é mantida pressionada.\kCom a carga máxima, Akuji solta uma poderosa chama.\kEla [atravessa inimigos e quebra certos objetos].\e
+[tk060]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Uma dica: [Nuvem].\e
+[tk061]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = A porta abre se todos os inimigos forem aniquilados.\kMas de nada adianta se você não os derrotar em uma certa ordem!\e
+[tk062]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Além daqui está o [Herói].\kA hora do acerto de contas chegou!\e
+[tk063]
+0 = O [Herói] capturou você! Você precisa encontrar seus [9 Poderes] para escapar!\e
+1 = Estas são [Pedras de Mana].\kColetar o bastante delas aumenta sua barra de vida.\e
+2 = Se apertar 2x numa direção, você faz uma [Corrida].\kExperimente agora mesmo!\e
+3 = Estas são [Pedras de Mana].\kElas não estão mais aqui...\e
+[tk064]
+0 = Salvar o jogo?\w
+1 = Salvamento concluído.\e
+[tk065]
+0 = Tem certeza de que quer salvar?\w
+1 = Salvo com sucesso.\e
+2 = Você adquiriu a habilidade de se transformar em [Morcego]!\kAperte a tecla [Cima] durante o pulo para se transformar.\kAperte a tecla [Pulo] repetidamente para voar.\kVocê fica disfarçado até bater numa parede.\eSeu fogo carrega enquanto a tecla [Fogo] é mantida pressionada.\kCom a carga máxima, você solta uma poderosa chama.\kAtravessa inimigos e quebra certos objetos.\e

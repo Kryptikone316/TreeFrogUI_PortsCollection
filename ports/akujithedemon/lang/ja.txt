@@ -1,0 +1,27 @@
+@code ja
+# Japanese: the game's own Japanese text and pictures come from the player's original files; only the port's menu words are here
+# (the original program's menus are in English).
+[ui]
+NEW GAME = はじめから
+CONTINUE = つづきから
+OPTION = オプション
+EXIT = おわる
+- OPTION - = - オプション -
+GAME LEVEL = 難易度
+SE VOLUME = 効果音量
+MUSIC VOLUME = 音楽音量
+LANGUAGE = 言語
+JUMP BUTTON = ジャンプボタン
+FIRE BUTTON = ファイアボタン
+GALLERY = ギャラリー
+ON = オン
+OFF = オフ
+EASY = かんたん
+NORMAL = ふつう
+HARD = むずかしい
+TIME = タイム
+MANA = マナ
+---- RESULT ---- = ---- 結果 ----
+RESET = リセット
+Yes = はい
+No = いいえ

@@ -1,0 +1,328 @@
+@code tr
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = YENİ OYUN
+CONTINUE = DEVAM ET
+OPTION = SEÇENEKLER
+EXIT = ÇIKIŞ
+- OPTION - = - SEÇENEKLER -
+GAME LEVEL = ZORLUK
+SE VOLUME = EFEKT SESİ
+MUSIC VOLUME = MÜZİK SESİ
+LANGUAGE = DİL
+GALLERY = GALERİ
+ON = AÇIK
+OFF = KAPALI
+EASY = KOLAY
+NORMAL = NORMAL
+HARD = ZOR
+TIME = SÜRE
+MANA = MANA
+---- RESULT ---- = ---- SONUÇ ----
+RESET = YENİDEN BAŞLAT
+Yes = Evet
+No = Hayır
+[%s] is discovered! = [%s] keşfedildi!
+Firing = Ateş Etme
+Fire Plus = Ateş+
+Charging = Şarj
+Hi-Jumping = Yüksek Zıplama
+Dashing = Atılma
+Wall Jumping = Duvar Zıplaması
+Cloud = Bulut
+Bat = Yarasa
+A Demon ruled this land... = Bir Şeytan bu diyarı yönetirdi...
+his name was Akuji. = adı Akuji'ydi.
+Akuji liked mischief... = Akuji yaramazlığı severdi...
+This troubled the people! = Bu halk için dert olmuştu!
+Then, one day, a great hero = Sonra bir gün büyük bir kahraman
+visited this country.. = bu ülkeyi ziyaret etti..
+After much fighting, Akuji = Uzun bir savaştan sonra Akuji
+was defeated by this Hero. = bu Kahraman tarafından yenildi.
+The Hero was praised through = Kahraman ülkede göklere çıkarıldı
+-out the land and became King. = ve kral oldu.
+Akuji's powers were sealed = Akuji'nin güçleri dokuz taşa
+into nine stones.... = mühürlendi....
+And he was banished into a = Kendisi de karanlık bir
+dark Labyrinth. = Labirent'e sürüldü.
+Anyways. = Neyse...
+In order for Akuji to = Akuji'nin kahramandan intikam
+have his revenge on the hero = alabilmesi için dokuz gücünü bu
+He must find his nine powers = yeraltı labirentinde
+in this underground labyrinth! = bulması gerek!
+Light covered Akuji as = Akuji son mührü kırınca
+he broke the last seal... = ışık onu sardı...
+He's transforming back! = Eski haline dönüyor!
+What's going on?!? = Neler oluyor?!?
+His horns are all that grew..! = Sadece boynuzları büyümüş..!
+Akuji learned a lesson. = Akuji bir ders aldı.
+Disgusted, he decides to = İğrenerek, artık yaramazlık
+not cause mischief anymore. = yapmamaya karar verdi.
+JUMP BUTTON = ZIPLAMA TUŞU
+FIRE BUTTON = ATEŞ TUŞU
+[tk001]
+0 = [Kahraman] seni yakaladı! Kaçmak için [9 Gücünü] bulmalısın!\e
+1 = Bunlar [Mana Taşları].\kYeterince toplarsan can çubuğun uzar.\e
+2 = Bir yöne 2 kez basarsan [Atılma] yapabilirsin.\kHemen dene!\e
+3 = Bunlar [Mana Taşları].\kArtık burada değiller...\e
+4 = Bu kapıyı açmak için "S" derecesi gerekir.\e
+[tk002]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+2 = [Şeytan Heykeli] ile konuşursan oyunu kaydedebilirsin.\kİlerisi tehlikeli, oyunu kaydetsen iyi olur.\e
+[tk003]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+2 = Yeşil gözlere [Herohero] denir.\kBelirli bir eşya olmadan yanlarından geçemezsin...\e
+3 = Artık Ateş tuşuyla ateş edebilirsin.\kBir düşmanı yenince bazen [İyileştirme Eşyası] bırakır.\e
+4 = Düğmeyi erken bırakarak zıplamayı ayarlayabilirsin.\e
+[tk004]
+0 = Kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+2 = [Galeri Kitabı #1] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk005]
+0 = İlerleme kaydedilsin mi?\w
+1 = Veriler kaydedildi.\e
+2 = İlerde bir boss var.\kOyunu kaydettiğinden emin ol.\e
+[tk006]
+0 = Burada kaydedilsin mi?\w
+1 = Oyun kaydedildi.\e
+2 = [Zıplama Gücün] arttı!\kArtık daha önce görmediğin yerleri keşfedebilirsin.\e
+[tk007]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+[tk008]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+2 = Bu sert bloğa [Gashi-gashi] denir.\kYeterli ateş gücü olmadan onu kıramazsın.\e
+[tk009]
+0 = Oyun kaydedilsin mi?\w
+1 = Tamam. Kayıt tamamlandı.\e
+2 = Gördüğün gibi kapı kilitli.\kBurada bir yerde bir [Anahtar] olmalı.\e
+[tk010]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyun kaydedildi.\e
+2 = [Galeri Kitabı #2] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk011]
+0 = Oyun kaydedilsin mi?\w
+1 = Tamam.\e
+2 = Bu mavi topağa [Poyo-Poyo] denir.\kÜstüne zıplarsan çok yükseğe sıçrarsın!\e
+[tk012]
+0 = İlerleme kaydedilsin mi?\w
+1 = Tamam!\e
+2 = Bu mavi topağa [Poyo-Poyo] denir.\kÜstüne zıplarsan çok yükseğe sıçrarsın!\kOk tuşlarıyla yörüngeni de değiştirebilirsin.\kYani zamanlamayı tutturursan.\e
+[tk013]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Ateş Gücün] arttı!\kAteşin daha uzağa gidiyor ve artık iki kat güçlü.\e
+[tk014]
+0 = İlerleme kaydedilsin mi?\w
+1 = Bitti.\e
+2 = [Şamdan]a ateş tutarsan bir alev yanar.\kHepsi yandığında...\e
+[tk015]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+[tk016]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyunun kaydedildi.\e
+2 = Bu uçurumun tepesinde iki [Altın Mana Taşı] var.\kŞu an onlara ulaşamazsın.\e
+3 = [Yetenek 1] tekrarı:\kYön tuşuna iki kez basarsan Atılma yapabilirsin.\k[Yetenek 2] tekrarı:\kAteş düğmesi iki ateş topu fırlatır.\e
+4 = [Galeri Kitabı #3] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk017]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Başına dikkat et!\e
+[tk018]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk019]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Suya düşersen oyun biter!\kÇok dikkatli ilerle.\e
+[tk020]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Tüm anahtarlara basılırsa kapı açılır.\e
+[tk021]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk022]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Duvar Zıplaması] ile daha yükseğe çıkabilirsin.\kDuvara değerken zıplama düğmesine basarak duvar zıplaması yap.\e
+[tk023]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Boss odasına bu yoldan gidilir.\kDövüşe hazırlan!\e
+[tk024]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk025]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk026]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk027]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk028]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Bu [Mana Taşları]ndan biri sahte.\kDikkatli bakarsan farkı görebilirsin.\e
+[tk029]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk030]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk031]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Doğru cevap [NNY].\kBir düşün.\e
+[tk032]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Bu kapıdan [Bulut] ile geçebilirsin.\kOna sahipken zıplarken [Aşağı] tuşuna bas, dönüşürsün.\kBu seni düşmanlardan da gizler.\e
+[tk033]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk034]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk035]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk036]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Artık [Bulut] kılığına girebilirsin.\kDönüşmek için zıplarken [Aşağı] tuşuna bas.\kGeri dönüşmek zaman alır, bu yüzden dikkatli kullan.\e
+[tk037]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [HenaHena] titriyor.\kBunlar yok edilince bu kapı açılır.\kAteş onlara zarar vermez...\e
+[tk038]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = ↑ Labirent çıkışı.\e
+3 = [Galeri Kitabı #4] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk039]
+0 = Oyun kaydedilsin mi?\w
+1 = Oyun kaydedildi.\e
+2 = Bu yol yeni başlayanlar için.\e
+[tk040]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Yetenek 1] tekrarı:\kYön tuşuna iki kez basarsan Atılma yapabilirsin.\e
+3 = [Yetenek 2] tekrarı:\kAteş düğmesi iki ateş topu fırlatır.\e
+4 = [Yetenek 3] tekrarı:\kDuvara değerken zıplama düğmesine basarak duvar zıplaması yap.\e
+5 = [Yetenek 4] tekrarı:\kBulut olmak için zıplarken [Aşağı] tuşuna bas.\kGeri dönüşmek zaman alır, bu yüzden dikkatli kullan.\e
+6 = [Yetenek 4b] tekrarı:\kBu kapıdan [Bulut] ile geçebilirsin.\kOna sahipken zıplarken [Aşağı] tuşuna bas, dönüşürsün.\kBu seni düşmanlardan da gizler.\e
+7 = [Galeri Kitabı #5] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk041]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk042]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Bu kırmızı topağa [Boyo-Boyo] denir.\kÜstüne zıplarsan çok yükseğe sıçrarsın!\kOk tuşlarıyla yörüngeni de değiştirebilirsin.\kYaklaşırken dikkatli ol.\e
+[tk043]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Bulut]u kullanmayı dene.\e
+[tk044]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Bulut]u kullan, Luke...\e
+[tk045]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = İtsen bile faydasız.\e
+3 = [Galeri Kitabı #6] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk046]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Bu sert bloğa [Goti-goti] denir.\kYeterli ateş gücü olmadan onu kıramazsın.\e
+[tk047]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = İpucu: [Bulut]u kullan.\e
+[tk048]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Dodo] ona ateş edersen kaybolur.\kYeniden belirirken en savunmasızdır.\kBu fırsatı onu öldürmek için kullan!\e
+[tk049]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Bulut]u denemeni öneririm.\e
+[tk050]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Bulut]a bir şans ver.\e
+[tk051]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Bu yuvarlak şeye [GoroGoro] denir.\kOna ateş edersen yuvarlanır.\e
+[tk052]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Orada yukarıda bir şey var.\k[Yarasa]yı aldıysan muhtemelen oraya ulaşabilirsin.\kBu arada...\kZıplarken Yukarı'ya basarsan dönüşürsün.\kZıplama düğmesine tekrar tekrar basarak uç!\e
+[tk053]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Şuradaki odaya zıplayarak çıkmaya çalışma. Olmaz.\kAma [Yarasa] olsaydı...\kBu arada.\kZıplarken Yukarı'ya basarsan dönüşürsün.\kZıplama düğmesine tekrar tekrar basarak uç!\e
+[tk054]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Burada [Bulut]u dene..\e
+[tk055]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = [Bulut]u kullanmayı dene.\e
+[tk056]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+2 = Bu odada düşmanı kendi yararına kullan.\e
+[tk057]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = İpucu: [Bulut].\e
+3 = [Galeri Kitabı #7] buldun!\kOyunu bitirdikten sonra SEÇENEKLER ekranına bak.\kYedisini de topla!\e
+[tk058]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = İpucu: [Bulut].\e
+[tk059]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Akuji [Yarasa]ya dönüşme yeteneğini kazandı!\kDönüşmek için zıplarken [Yukarı] tuşuna bas.\kUçmak için [Zıplama] tuşuna tekrar tekrar bas.\kAkuji bir duvara çarpana kadar kılıkta kalır.\e
+3 = [Ateş] tuşu basılı tutuldukça Akuji'nin ateş gücü dolar.\kTam dolunca Akuji güçlü bir alev püskürtebilir.\kAyrıca [düşmanları deler ve bazı nesneleri kırar].\e
+[tk060]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = İpucu: [Bulut].\e
+[tk061]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = Tüm düşmanlar yok edilirse kapı açılır.\kAma onları belirli bir sırayla yenmezsen işe yaramaz!\e
+[tk062]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = Burada [Kahraman] seni bekliyor.\kHesaplaşma saati geldi çattı!\e
+[tk063]
+0 = [Kahraman] seni yakaladı! Kaçmak için [9 Gücünü] bulmalısın!\e
+1 = Bunlar [Mana Taşları].\kYeterince toplarsan can çubuğun uzar.\e
+2 = Bir yöne 2 kez basarsan [Atılma] yapabilirsin.\kHemen dene!\e
+3 = Bunlar [Mana Taşları].\kArtık burada değiller...\e
+[tk064]
+0 = Oyun kaydedilsin mi?\w
+1 = Kayıt tamamlandı.\e
+[tk065]
+0 = Kaydetmek istediğine emin misin?\w
+1 = Kayıt başarılı.\e
+2 = [Yarasa]ya dönüşme yeteneğini kazandın!\kDönüşmek için zıplarken [Yukarı] tuşuna bas.\kUçmak için [Zıplama] tuşuna tekrar tekrar bas.\kBir duvara çarpana kadar kılıkta kalırsın.\e[Ateş] tuşu basılı tutuldukça ateş gücün dolar.\kTam dolunca güçlü bir alev püskürtebilirsin.\kDüşmanları deler ve bazı nesneleri kırar.\e
