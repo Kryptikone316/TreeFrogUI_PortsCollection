@@ -1,0 +1,17 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "agamewithakitty",
+  "name": "A Game with a Kitty",
+  "launcher": "A Game with a Kitty.sh",
+  "launch": {
+    "type": "native",
+    "binary": "kitty.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/kitty.zip"],
+    ["gamedata/kitty.app"]
+  ],
+  "setup_guide": "docs/setup/agamewithakitty.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/agamewithakitty.md"
+}
