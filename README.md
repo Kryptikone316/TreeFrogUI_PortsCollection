@@ -11,7 +11,7 @@ archives.
 
 ## Supported ports
 
-Currently this repo has 50 available ports, as showed on the tables bellow.
+Currently this repo has 51 available ports, as showed on the tables bellow.
 
 ### Standalone ports
 
@@ -41,14 +41,15 @@ Currently this repo has 50 available ports, as showed on the tables bellow.
     <td align="center"><a href="docs/setup/nikwi.md"><img src="ports/nikwi/boxart.png" width="150" alt="Nikwi Deluxe floppy box art"><br><strong>Nikwi Deluxe</strong></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="docs/setup/sdlpop.md"><img src="ports/sdlpop/boxart.png" width="150" alt="Prince of Persia floppy box art"><br><strong>Prince of Persia</strong></a></td>
     <td align="center"><a href="docs/setup/sdlzombies.md"><img src="ports/sdlzombies/boxart.png" width="150" alt="SDL Zombies floppy box art"><br><strong>SDL Zombies</strong></a></td>
     <td align="center"><a href="docs/setup/froggytux.md"><img src="ports/froggytux/boxart.png" width="150" alt="SuperTux floppy box art"><br><strong>SuperTux</strong></a></td>
     <td align="center"><a href="docs/setup/tinystg.md"><img src="ports/tinystg/boxart.png" width="150" alt="TinySTG floppy box art"><br><strong>TinySTG</strong></a></td>
     <td align="center"><a href="docs/setup/tubularix.md"><img src="ports/tubularix/boxart.png" width="150" alt="Tubularix floppy box art"><br><strong>Tubularix</strong></a></td>
     <td align="center"><a href="docs/setup/froggytuxracer.md"><img src="ports/froggytuxracer/boxart.png" width="150" alt="Tux Racer floppy box art"><br><strong>Tux Racer</strong></a></td>
-    <td align="center"><a href="docs/setup/watercloset.md"><img src="ports/watercloset/boxart.png" width="150" alt="Water Closet floppy box art"><br><strong>Water Closet</strong></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="docs/setup/watercloset.md"><img src="ports/watercloset/boxart.png" width="150" alt="Water Closet floppy box art"><br><strong>Water Closet</strong></a></td>
     <td align="center"><a href="docs/setup/zombieattack.md"><img src="ports/zombieattack/boxart.png" width="150" alt="Zombie Attack floppy box art"><br><strong>Zombie Attack</strong></a></td>
   </tr>
 </table>
