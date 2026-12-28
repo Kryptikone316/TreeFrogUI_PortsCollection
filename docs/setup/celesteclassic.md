@@ -48,8 +48,17 @@ copy: put the zip's `data` folder itself into `gamedata/`, so that `gamedata/dat
 
 Put the card back, and select **Celeste Classic** under **Games → Ports**.
 
-You should see the black, starry title screen with the CELESTE mountain logo, and hear music. Press **A** (or **B**) to
-begin. The "X+C" on the title screen is the PICO-8 version's key names; here, A and B do the same.
+You get the game's title screen with the CELESTE mountain logo, music, and a menu under it:
+
+| Menu item | What it does |
+|--|--|
+| **Play Celeste Classic** | Starts the game, from the first room |
+| **High Score** | Shows your best run (see below), and lets you reset it |
+| **Options** | Sound effects, music and mute settings, and screenshake |
+| **Exit Game** | Back to the front-end |
+
+Move with up / down and choose with **A**. **B** goes back. After **Play**, the game runs as the original does: the flash, the music
+change, and the first room (100 m).
 
 ## Controls
 
@@ -58,12 +67,43 @@ begin. The "X+C" on the title screen is the PICO-8 version's key names; here, A 
 | D-pad | Move; look up or down; aim the dash |
 | A | Jump (also off a wall you are pressed against) |
 | B | Dash |
-| Start | Pause |
+| Start | Pause menu |
 | X | Screenshake on / off |
-| L1 + R1 (hold about a second) | Back to the start of the game |
+| L1 + R1 (hold about a second) | Start the game over, from its title screen |
 | Select + Start (hold) | Leave the game at once |
 
-The game has no save: it always starts from the title screen, and the pause menu is only a pause.
+In the menus: up / down move, left / right change a setting (hold to repeat), **A** chooses, **B** goes back.
+
+The game itself has no save: a run always starts from the first room.
+
+## Pause menu
+
+**Start** pauses the game and opens a menu: **Continue** (or press Start or B again), **Options** (the same screen as in the main
+menu, so you can change the volume while the game is paused and hear it straight away) and **Main Menu**, which ends the run and
+goes back to the title menu.
+
+## High score
+
+The game keeps no score of its own, so the port keeps the best run it has seen, shown **stage first, then score**:
+
+- **Stage** is the furthest room you have reached, as the game names it: `100 m` up to `3000 m`, `old site`, or `summit`.
+- **Score** is the number of strawberries you had collected in that run.
+
+A run beats the best one if it reaches a further stage, or the same stage with more strawberries. It is saved when you pause, go back to the menu or
+leave, so it counts even if you stop halfway. Choose **High Score** in the main menu and press **X** to reset it (you are asked to confirm with **A**, or **B** to cancel).
+
+## Options
+
+| Option | What it does |
+|--|--|
+| Sound effects | On / off |
+| Effects volume | 0 to 10 |
+| Music | On / off |
+| Music volume | 0 to 10 |
+| Mute all | Silences everything at once, and keeps the other settings as they are |
+| Screenshake | On / off (the X button does the same during the game) |
+
+Changes apply at once, and are remembered.
 
 ## If it does not start
 
@@ -91,7 +131,21 @@ download, so download the zip again.
 
 | File | What it is |
 |--|--|
+| `save/settings.txt` | Your options |
+| `save/scores.txt` | Your high score. Delete it, or reset it in the menu, to start over |
 | `log.txt`, `log.prev.txt` | What the port printed on its last two runs |
 | `log.short.txt` | The log of a run that lasted under 10 seconds (a launch that dropped straight back to the menu) |
+
+## Other ways to play it
+
+The card also has PICO-8 players (the **fake08**, **picante8** and **retro8** cores, under the PICO-8 system). If you own or have
+downloaded the *Celeste Classic* cartridge (`Celeste.p8.png`, from the game's page on the Lexaloffle BBS), you can put it in
+`roms/pico8` and play the original cartridge that way. That is the right choice for the rest of the PICO-8 library, and for the
+cartridge exactly as its authors published it.
+
+This port is the dedicated alternative. It runs the game's own code natively (ccleste) and does not need the cartridge. It starts
+from its own entry under **Games → Ports** with box art, and adds what the cartridge has no room for: the menu, a high score
+(stage and strawberries), a pause menu, and separate on / off and volume settings for effects and music with a mute, all remembered
+between sessions.
 
 Tested on the SF3500; not tested on the other devices (SF3000, SF3000 HD, SF3100, GB350).

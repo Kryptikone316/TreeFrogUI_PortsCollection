@@ -35,7 +35,7 @@ export SDL_NOMOUSE=1
 : > log.txt
 rc=0
 t0=$(date +%s)
-"$PORT_DIR/ccleste.mipsel" "$PORT_DIR/gamedata" < /dev/null >> log.txt 2>&1 || rc=$?
+"$PORT_DIR/ccleste.mipsel" "$PORT_DIR/gamedata" "$PORT_DIR/save" < /dev/null >> log.txt 2>&1 || rc=$?
 echo "EXIT CODE: $rc" >> log.txt
 t1=$(date +%s)
 if [ $((t1 - t0)) -lt 10 ]; then cp log.txt log.short.txt; fi

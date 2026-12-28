@@ -14,7 +14,8 @@ SETTING UP (about two minutes)
          roms/ports/celesteclassic/gamedata/
      Any file name is fine, so "ccleste-win (1).zip" works. (An unpacked copy works too: put the zip's  data  folder
      into gamedata/, so that gamedata/data/gfx.bmp exists.)
-  3. Put the card back and start "Celeste Classic" under Games > Ports. Press A to begin.
+  3. Put the card back and start "Celeste Classic" under Games > Ports. A menu appears over the game's title screen:
+     Play Celeste Classic, High Score, Options, Exit Game. Up/down and A choose, B goes back.
   Nothing is installed or unpacked on the card: the port reads the files straight out of the download.
 
 IF IT DOES NOT START
@@ -29,11 +30,20 @@ CONTROLS
   D-pad         move, look up / down, aim the dash
   A             jump (also off a wall)
   B             dash
-  Start         pause
+  Start         pause menu: Continue / Options / Main Menu
   X             screenshake on / off
-  L1 + R1       hold about a second: back to the start of the game
+  L1 + R1       hold about a second: start the game over
   Select+Start  hold: leave the game at once
-  (The "X+C" on the title screen is the PICO-8 keys; A or B starts the game.)
+
+MENUS
+  High Score shows your best run: the furthest stage (100 m ... summit), then the strawberries you had in it. A resets it.
+  Options: sound effects and music, each on/off with a volume of 0-10, a mute for everything, and screenshake. They can also be
+  reached from the pause menu, and are remembered (save/settings.txt; the high score is in save/scores.txt).
+
+OTHER WAYS TO PLAY
+  The card's PICO-8 players (fake08, picante8, retro8) can run the original Celeste.p8.png cartridge from roms/pico8. This port
+  is the dedicated version: it needs no cartridge, starts from Games > Ports, and adds the menu, high score, pause menu and
+  separate effect / music volumes.
 
 THE PORT
   Written for the Datafrog SF3500: front end, display, sound and pad code of its own around ccleste's unmodified game logic.
