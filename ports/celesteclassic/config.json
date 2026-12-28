@@ -1,0 +1,19 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "celesteclassic",
+  "name": "Celeste Classic",
+  "launcher": "Celeste Classic.sh",
+  "launch": {
+    "type": "native",
+    "binary": "ccleste.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/ccleste-win.zip"],
+    ["gamedata/ccleste-master.zip"],
+    ["gamedata/ccleste-1.4.0.zip"],
+    ["gamedata/data/gfx.bmp", "gamedata/data/font.bmp", "gamedata/data/mus0.ogg"]
+  ],
+  "setup_guide": "docs/setup/celesteclassic.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/celesteclassic.md"
+}
