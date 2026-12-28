@@ -1,0 +1,7 @@
+@code en
+# English text fixes
+[ui]
+[tk038]
+0 = Save your game?\w
+1 = Save Complete.\e
+2 = ↑ Labyrinth exit.\e

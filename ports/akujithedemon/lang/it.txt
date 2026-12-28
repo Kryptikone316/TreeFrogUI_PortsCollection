@@ -1,0 +1,328 @@
+@code it
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NUOVO GIOCO
+CONTINUE = CONTINUA
+OPTION = OPZIONI
+EXIT = ESCI
+- OPTION - = - OPZIONI -
+GAME LEVEL = DIFFICOLTÀ
+SE VOLUME = VOLUME EFFETTI
+MUSIC VOLUME = VOLUME MUSICA
+LANGUAGE = LINGUA
+GALLERY = GALLERIA
+ON = SÌ
+OFF = NO
+EASY = FACILE
+NORMAL = NORMALE
+HARD = DIFFICILE
+TIME = TEMPO
+MANA = MANA
+---- RESULT ---- = ---- RISULTATO ----
+RESET = RICOMINCIA
+Yes = Sì
+No = No
+[%s] is discovered! = [%s] scoperto!
+Firing = Sparo
+Fire Plus = Fuoco+
+Charging = Carica
+Hi-Jumping = Salto alto
+Dashing = Scatto
+Wall Jumping = Salto a muro
+Cloud = Nuvola
+Bat = Pipistrello
+A Demon ruled this land... = Un demone governava questa terra...
+his name was Akuji. = il suo nome era Akuji.
+Akuji liked mischief... = Ad Akuji piaceva fare dispetti...
+This troubled the people! = La gente era preoccupata!
+Then, one day, a great hero = Poi, un giorno, un grande eroe
+visited this country.. = visitò questo paese..
+After much fighting, Akuji = Dopo un lungo combattimento,
+was defeated by this Hero. = Akuji fu sconfitto dall'Eroe.
+The Hero was praised through = L'Eroe fu lodato in tutta la
+-out the land and became King. = terra e divenne re.
+Akuji's powers were sealed = I poteri di Akuji furono
+into nine stones.... = sigillati in nove pietre....
+And he was banished into a = E lui fu esiliato in un oscuro
+dark Labyrinth. = Labirinto.
+Anyways. = Comunque...
+In order for Akuji to = Perché Akuji si vendichi dell'eroe
+have his revenge on the hero = deve trovare i suoi nove poteri
+He must find his nine powers = in questo labirinto
+in this underground labyrinth! = sotterraneo!
+Light covered Akuji as = La luce avvolse Akuji quando
+he broke the last seal... = spezzò l'ultimo sigillo...
+He's transforming back! = Sta tornando com'era!
+What's going on?!? = Cosa sta succedendo?!?
+His horns are all that grew..! = Gli sono cresciute solo le corna..!
+Akuji learned a lesson. = Akuji ha imparato la lezione.
+Disgusted, he decides to = Disgustato, decide di non
+not cause mischief anymore. = fare più dispetti.
+JUMP BUTTON = TASTO SALTO
+FIRE BUTTON = TASTO FUOCO
+[tk001]
+0 = L'[Eroe] ti ha catturato! Devi trovare i tuoi [9 Poteri] per fuggire!\e
+1 = Queste sono [Pietre di Mana].\kRaccoglierne abbastanza aumenta la tua barra della vita.\e
+2 = Se premi 2 volte una direzione, puoi fare uno [Scatto].\kProvalo subito!\e
+3 = Queste sono [Pietre di Mana].\kNon ci sono più...\e
+4 = Serve il grado "S" per aprire questa porta.\e
+[tk002]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+2 = Parlando con la [Statua del Diavolo] puoi salvare la partita.\kMeglio salvare: più avanti è pericoloso.\e
+[tk003]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+2 = Gli occhi verdi si chiamano [Herohero].\kNon puoi superarli senza un certo oggetto...\e
+3 = Ora puoi sparare con il tasto Fuoco.\kSconfiggendo un nemico, a volte lascia un [Oggetto curativo].\e
+4 = Puoi regolare il salto rilasciando prima il pulsante.\e
+[tk004]
+0 = Salvare?\w
+1 = La partita è stata salvata.\e
+2 = Hai trovato il [Libro della Galleria n.1]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk005]
+0 = Salvare i progressi?\w
+1 = Dati salvati.\e
+2 = Più avanti c'è un boss.\kRicordati di salvare la partita.\e
+[tk006]
+0 = Salvare qui?\w
+1 = La partita è stata salvata.\e
+2 = Il tuo [Potere di salto] è aumentato!\kOra puoi esplorare zone mai viste prima.\e
+[tk007]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+[tk008]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+2 = Questo blocco duro si chiama [Gashi-gashi].\kNon puoi romperlo senza abbastanza potenza di fuoco.\e
+[tk009]
+0 = Salvare la partita?\w
+1 = OK. Salvataggio completato.\e
+2 = La porta è chiusa a chiave, come vedi.\kDa qualche parte qui dentro ci dev'essere un [Interruttore].\e
+[tk010]
+0 = Salvare la partita?\w
+1 = Partita salvata.\e
+2 = Hai trovato il [Libro della Galleria n.2]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk011]
+0 = Salvare la partita?\w
+1 = Fatto.\e
+2 = Questa massa blu si chiama [Poyo-Poyo].\kSe ci salti sopra, rimbalzi molto in alto!\e
+[tk012]
+0 = Salvare i progressi?\w
+1 = Fatto!\e
+2 = Questa massa blu si chiama [Poyo-Poyo].\kSe ci salti sopra, rimbalzi molto in alto!\kPuoi anche cambiare traiettoria con le frecce.\kCioè, se scegli bene il momento.\e
+[tk013]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Il tuo [Potere di fuoco] è aumentato!\kIl tuo fuoco arriva più lontano ed è due volte più forte.\e
+[tk014]
+0 = Salvare i progressi?\w
+1 = Finito.\e
+2 = Si accende una fiamma se colpisci il [Candelabro] con il fuoco.\kQuando saranno tutti accesi...\e
+[tk015]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+[tk016]
+0 = Salvare la partita?\w
+1 = La partita è stata salvata.\e
+2 = In cima a questa scogliera ci sono due [Pietre di Mana Dorate].\kPer ora non riesci a raggiungerle.\e
+3 = Ripasso dell'[Abilità 1]:\kPuoi fare uno Scatto premendo due volte la direzione.\kRipasso dell'[Abilità 2]:\kIl pulsante di fuoco lancia due palle di fuoco.\e
+4 = Hai trovato il [Libro della Galleria n.3]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk017]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Attento alla testa!\e
+[tk018]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk019]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Se cadi in acqua, è game over!\kProcedi con molta cautela.\e
+[tk020]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = La porta si aprirà se premi tutti gli interruttori.\e
+[tk021]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk022]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Con il [Salto a muro] puoi salire più in alto.\kPremi salto mentre tocchi un muro per fare un salto a muro.\e
+[tk023]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Da questa parte c'è la stanza del boss.\kPreparati al combattimento!\e
+[tk024]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk025]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk026]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk027]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk028]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Una di queste [Pietre di Mana] è falsa.\kSe guardi bene, noterai la differenza.\e
+[tk029]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk030]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk031]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = La risposta giusta è [NNY].\kPensaci.\e
+[tk032]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Puoi passare questo cancello con la [Nuvola].\kQuando ce l'hai, premi [Giù] mentre salti per trasformarti.\kCosì ti camuffi anche dai nemici.\e
+[tk033]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk034]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk035]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk036]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Ora puoi camuffarti da [Nuvola].\kPremi [Giù] mentre salti per trasformarti.\kTornare normali richiede tempo, quindi usala con attenzione.\e
+[tk037]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Gli [HenaHena] tremano.\kQuesta porta si aprirà quando saranno distrutti.\kIl fuoco non fa loro male...\e
+[tk038]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = ↑ Uscita del labirinto.\e
+3 = Hai trovato il [Libro della Galleria n.4]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk039]
+0 = Salvare la partita?\w
+1 = Partita salvata.\e
+2 = Questa strada è per i principianti.\e
+[tk040]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Ripasso dell'[Abilità 1]:\kPuoi fare uno Scatto premendo due volte la direzione.\e
+3 = Ripasso dell'[Abilità 2]:\kIl pulsante di fuoco lancia due palle di fuoco.\e
+4 = Ripasso dell'[Abilità 3]:\kPremi salto mentre tocchi un muro per fare un salto a muro.\e
+5 = Ripasso dell'[Abilità 4]:\kPremi [Giù] mentre salti per trasformarti in nuvola.\kTornare normali richiede tempo, quindi usala con attenzione.\e
+6 = Ripasso dell'[Abilità 4b]:\kPuoi passare questo cancello con la [Nuvola].\kQuando ce l'hai, premi [Giù] mentre salti per trasformarti.\kCosì ti camuffi anche dai nemici.\e
+7 = Hai trovato il [Libro della Galleria n.5]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk041]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk042]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Questa massa rossa si chiama [Boyo-Boyo].\kSe ci salti sopra, rimbalzi molto in alto!\kPuoi anche cambiare traiettoria con le frecce.\kFai attenzione quando ti avvicini.\e
+[tk043]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Prova a usare la [Nuvola].\e
+[tk044]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Usa la [Nuvola], Luke...\e
+[tk045]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = È inutile, anche se spingi.\e
+3 = Hai trovato il [Libro della Galleria n.6]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk046]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Questo blocco duro si chiama [Goti-goti].\kNon puoi romperlo senza abbastanza potenza di fuoco.\e
+[tk047]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Suggerimento: usa la [Nuvola].\e
+[tk048]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Il [Dodo] sparisce se gli spari.\kÈ più vulnerabile mentre riappare.\kApprofittane per eliminarlo!\e
+[tk049]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Ti consiglio di provare la [Nuvola].\e
+[tk050]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Dai una possibilità alla [Nuvola].\e
+[tk051]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Questa cosa rotonda si chiama [GoroGoro].\kSi può far rotolare sparandogli.\e
+[tk052]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = C'è qualcosa lassù.\kProbabilmente ci arrivi se hai preso il [Pipistrello].\kA proposito...\kSe premi Su mentre salti, ti trasformi.\kVola premendo ripetutamente il pulsante di salto!\e
+[tk053]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Non provare a raggiungere quella stanza lassù saltando. Non funzionerà.\kMa con il [Pipistrello]...\kA proposito.\kSe premi Su mentre salti, ti trasformi.\kVola premendo ripetutamente il pulsante di salto!\e
+[tk054]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Prova qui la [Nuvola]..\e
+[tk055]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Prova a usare la [Nuvola].\e
+[tk056]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+2 = Usa il nemico a tuo vantaggio in questa stanza.\e
+[tk057]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Un suggerimento: [Nuvola].\e
+3 = Hai trovato il [Libro della Galleria n.7]!\kGuardalo nella schermata OPZIONI dopo aver finito il gioco.\kRaccoglili tutti e sette!\e
+[tk058]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Un suggerimento: [Nuvola].\e
+[tk059]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Akuji ha ottenuto l'abilità di trasformarsi in [Pipistrello]!\kPremi il tasto [Su] mentre salti per trasformarti.\kPremi ripetutamente il tasto [Salto] per volare.\kAkuji resterà camuffato finché non urta un muro.\e
+3 = Il fuoco di Akuji si carica tenendo premuto il tasto [Fuoco].\kAlla massima carica, Akuji lancia una potente fiamma.\k[Attraversa i nemici e rompe certi oggetti].\e
+[tk060]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Un suggerimento: [Nuvola].\e
+[tk061]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = La porta si aprirà se annienti tutti i nemici.\kMa è inutile se non li sconfiggi in un certo ordine!\e
+[tk062]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Oltre questo punto si trova l'[Eroe].\kÈ giunta l'ora della resa dei conti!\e
+[tk063]
+0 = L'[Eroe] ti ha catturato! Devi trovare i tuoi [9 Poteri] per fuggire!\e
+1 = Queste sono [Pietre di Mana].\kRaccoglierne abbastanza aumenta la tua barra della vita.\e
+2 = Se premi 2 volte una direzione, puoi fare uno [Scatto].\kProvalo subito!\e
+3 = Queste sono [Pietre di Mana].\kNon ci sono più...\e
+[tk064]
+0 = Salvare la partita?\w
+1 = Salvataggio completato.\e
+[tk065]
+0 = Vuoi davvero salvare?\w
+1 = Salvataggio riuscito.\e
+2 = Hai ottenuto l'abilità di trasformarti in [Pipistrello]!\kPremi il tasto [Su] mentre salti per trasformarti.\kPremi ripetutamente il tasto [Salto] per volare.\kResterai camuffato finché non urti un muro.\eIl tuo fuoco si carica tenendo premuto il tasto [Fuoco].\kAlla massima carica, puoi lanciare una potente fiamma.\kAttraversa i nemici e rompe certi oggetti.\e

@@ -1,0 +1,328 @@
+@code fr
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NOUVEAU JEU
+CONTINUE = CONTINUER
+OPTION = OPTIONS
+EXIT = QUITTER
+- OPTION - = - OPTIONS -
+GAME LEVEL = DIFFICULTÉ
+SE VOLUME = VOLUME EFFETS
+MUSIC VOLUME = VOLUME MUSIQUE
+LANGUAGE = LANGUE
+GALLERY = GALERIE
+ON = OUI
+OFF = NON
+EASY = FACILE
+NORMAL = NORMAL
+HARD = DIFFICILE
+TIME = TEMPS
+MANA = MANA
+---- RESULT ---- = ---- RÉSULTAT ----
+RESET = RECOMMENCER
+Yes = Oui
+No = Non
+[%s] is discovered! = [%s] découvert !
+Firing = Tir
+Fire Plus = Feu+
+Charging = Charge
+Hi-Jumping = Saut haut
+Dashing = Course
+Wall Jumping = Saut mural
+Cloud = Nuage
+Bat = Chauve-souris
+A Demon ruled this land... = Un démon régnait sur ce pays...
+his name was Akuji. = il s'appelait Akuji.
+Akuji liked mischief... = Akuji aimait faire des farces...
+This troubled the people! = Cela inquiétait la population !
+Then, one day, a great hero = Puis, un jour, un grand héros
+visited this country.. = visita ce pays..
+After much fighting, Akuji = Après un rude combat, Akuji
+was defeated by this Hero. = fut vaincu par ce Héros.
+The Hero was praised through = Le Héros fut acclamé dans tout
+-out the land and became King. = le pays et devint roi.
+Akuji's powers were sealed = Les pouvoirs d'Akuji furent
+into nine stones.... = scellés dans neuf pierres....
+And he was banished into a = Et il fut banni dans un sombre
+dark Labyrinth. = Labyrinthe.
+Anyways. = Mais...
+In order for Akuji to = Pour qu'Akuji se venge du héros,
+have his revenge on the hero = il doit retrouver ses neuf
+He must find his nine powers = pouvoirs dans ce labyrinthe
+in this underground labyrinth! = souterrain !
+Light covered Akuji as = La lumière enveloppa Akuji quand
+he broke the last seal... = il brisa le dernier sceau...
+He's transforming back! = Il reprend sa forme !
+What's going on?!? = Que se passe-t-il ?!?
+His horns are all that grew..! = Seules ses cornes ont poussé..!
+Akuji learned a lesson. = Akuji a appris sa leçon.
+Disgusted, he decides to = Dégoûté, il décide de ne plus
+not cause mischief anymore. = faire de bêtises.
+JUMP BUTTON = BOUTON SAUT
+FIRE BUTTON = BOUTON FEU
+[tk001]
+0 = Le [Héros] vous a capturé ! Trouvez vos [9 Pouvoirs] pour vous échapper !\e
+1 = Voici des [Pierres de Mana].\kEn ramasser assez fait grandir votre jauge de vie.\e
+2 = Si vous appuyez 2 fois dans une direction, vous pouvez faire une [Course].\kEssayez tout de suite !\e
+3 = Voici des [Pierres de Mana].\kElles ne sont plus ici...\e
+4 = Il faut le rang « S » pour ouvrir cette porte.\e
+[tk002]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+2 = Parlez à la [Statue du Diable] pour sauvegarder votre partie.\kSauvegardez : c'est dangereux plus loin.\e
+[tk003]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+2 = Les yeux verts s'appellent des [Herohero].\kImpossible de les passer sans un certain objet...\e
+3 = Vous pouvez désormais tirer avec la touche Feu.\kUn ennemi vaincu laisse parfois un [Objet de soin].\e
+4 = Réglez votre saut en relâchant le bouton plus tôt.\e
+[tk004]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+2 = Vous avez trouvé le [Livre de galerie n°1] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk005]
+0 = Sauvegarder la progression ?\w
+1 = Données sauvegardées.\e
+2 = Il y a un boss plus loin.\kPensez à sauvegarder votre partie.\e
+[tk006]
+0 = Sauvegarder ici ?\w
+1 = La partie a été sauvegardée.\e
+2 = Votre [Puissance de saut] a augmenté !\kVous pouvez explorer des zones encore inconnues.\e
+[tk007]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+[tk008]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+2 = Ce bloc dur s'appelle [Gashi-gashi].\kImpossible de le briser sans assez de puissance de feu.\e
+[tk009]
+0 = Sauvegarder ?\w
+1 = OK. Sauvegarde terminée.\e
+2 = La porte est verrouillée, comme vous le voyez.\kIl doit y avoir un [Interrupteur] quelque part ici.\e
+[tk010]
+0 = Sauvegarder ?\w
+1 = Partie sauvegardée.\e
+2 = Vous avez trouvé le [Livre de galerie n°2] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk011]
+0 = Sauvegarder ?\w
+1 = Terminé.\e
+2 = Cette boule bleue s'appelle [Poyo-Poyo].\kSi vous sautez dessus, vous rebondirez très haut !\e
+[tk012]
+0 = Sauvegarder la progression ?\w
+1 = Terminé !\e
+2 = Cette boule bleue s'appelle [Poyo-Poyo].\kSi vous sautez dessus, vous rebondirez très haut !\kVous pouvez aussi changer de trajectoire avec les flèches.\kÀ condition de bien synchroniser.\e
+[tk013]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Votre [Puissance de feu] a augmenté !\kVotre feu va plus loin et est deux fois plus fort.\e
+[tk014]
+0 = Sauvegarder la progression ?\w
+1 = Terminé.\e
+2 = Une flamme s'allume si vous visez le [Chandelier] avec du feu.\kQuand ils seront tous allumés...\e
+[tk015]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+[tk016]
+0 = Sauvegarder ?\w
+1 = Votre partie a été sauvegardée.\e
+2 = Au sommet de cette falaise, il y a deux [Pierres de Mana dorées].\kVous ne pouvez pas les atteindre pour l'instant.\e
+3 = Rappel de la [Capacité 1] :\kVous pouvez courir en appuyant deux fois sur la direction.\kRappel de la [Capacité 2] :\kLe bouton de tir lance deux boules de feu.\e
+4 = Vous avez trouvé le [Livre de galerie n°3] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk017]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Attention à votre tête !\e
+[tk018]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk019]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Si vous tombez dans l'eau, c'est perdu !\kAvancez avec précaution.\e
+[tk020]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = La porte s'ouvrira quand tous les interrupteurs seront enfoncés.\e
+[tk021]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk022]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Le [Saut mural] vous permet de grimper plus haut.\kAppuyez sur saut contre un mur pour faire un saut mural.\e
+[tk023]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Par ici, la salle du boss.\kPréparez-vous au combat !\e
+[tk024]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk025]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk026]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk027]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk028]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = L'une de ces [Pierres de Mana] est fausse.\kEn regardant bien, vous verrez la différence.\e
+[tk029]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk030]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk031]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = La bonne réponse est [NNY].\kRéfléchissez-y.\e
+[tk032]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Le [Nuage] permet de passer cette grille.\kUne fois obtenu, appuyez sur [Bas] en sautant pour vous transformer.\kCela vous camoufle aussi aux yeux des ennemis.\e
+[tk033]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk034]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk035]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk036]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Vous pouvez désormais vous déguiser en [Nuage].\kAppuyez sur [Bas] en sautant pour vous transformer.\kReprendre forme prend du temps : utilisez-le avec soin.\e
+[tk037]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Les [HenaHena] tremblent.\kCette porte s'ouvrira quand ils seront détruits.\kLe feu ne leur fait aucun mal...\e
+[tk038]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = ↑ Sortie du labyrinthe.\e
+3 = Vous avez trouvé le [Livre de galerie n°4] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk039]
+0 = Sauvegarder ?\w
+1 = Partie sauvegardée.\e
+2 = Ce chemin est pour les débutants.\e
+[tk040]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Rappel de la [Capacité 1] :\kVous pouvez courir en appuyant deux fois sur la direction.\e
+3 = Rappel de la [Capacité 2] :\kLe bouton de tir lance deux boules de feu.\e
+4 = Rappel de la [Capacité 3] :\kAppuyez sur saut contre un mur pour faire un saut mural.\e
+5 = Rappel de la [Capacité 4] :\kAppuyez sur [Bas] en sautant pour devenir un nuage.\kReprendre forme prend du temps : utilisez-le avec soin.\e
+6 = Rappel de la [Capacité 4b] :\kLe [Nuage] permet de passer cette grille.\kUne fois obtenu, appuyez sur [Bas] en sautant pour vous transformer.\kCela vous camoufle aussi aux yeux des ennemis.\e
+7 = Vous avez trouvé le [Livre de galerie n°5] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk041]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk042]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Cette boule rouge s'appelle [Boyo-Boyo].\kSi vous sautez dessus, vous rebondirez très haut !\kVous pouvez aussi changer de trajectoire avec les flèches.\kApprochez-vous avec prudence.\e
+[tk043]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Essayez d'utiliser le [Nuage].\e
+[tk044]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Utilise le [Nuage], Luke...\e
+[tk045]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = C'est inutile, même en poussant.\e
+3 = Vous avez trouvé le [Livre de galerie n°6] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk046]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Ce bloc dur s'appelle [Goti-goti].\kImpossible de le briser sans assez de puissance de feu.\e
+[tk047]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Indice : utilisez le [Nuage].\e
+[tk048]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Le [Dodo] disparaît si vous lui tirez dessus.\kIl est le plus vulnérable quand il réapparaît.\kProfitez-en pour l'achever !\e
+[tk049]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Je vous conseille d'essayer le [Nuage].\e
+[tk050]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Tentez le [Nuage].\e
+[tk051]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Ce truc rond s'appelle [GoroGoro].\kOn peut le faire rouler en lui tirant dessus.\e
+[tk052]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Il y a quelque chose là-haut.\kVous pourrez sans doute l'atteindre avec la [Chauve-souris].\kAu fait...\kSi vous appuyez sur Haut en sautant, vous vous transformez.\kVolez en tapotant le bouton de saut !\e
+[tk053]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = N'essayez pas d'atteindre cette salle là-haut en sautant. Ça ne marchera pas.\kMais avec la [Chauve-souris]...\kAu fait.\kSi vous appuyez sur Haut en sautant, vous vous transformez.\kVolez en tapotant le bouton de saut !\e
+[tk054]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Essayez le [Nuage] ici..\e
+[tk055]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Essayez d'utiliser le [Nuage].\e
+[tk056]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+2 = Servez-vous de l'ennemi dans cette salle.\e
+[tk057]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Un indice : [Nuage].\e
+3 = Vous avez trouvé le [Livre de galerie n°7] !\kConsultez-le dans l'écran OPTIONS après avoir fini le jeu.\kTrouvez les sept !\e
+[tk058]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Un indice : [Nuage].\e
+[tk059]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Akuji peut désormais se transformer en [Chauve-souris] !\kAppuyez sur [Haut] en sautant pour vous transformer.\kTapotez la touche [Saut] pour voler.\kAkuji reste déguisé jusqu'à ce qu'il heurte un mur.\e
+3 = Le feu d'Akuji se charge tant que la touche [Feu] est maintenue.\kChargé au maximum, Akuji lance une puissante flamme.\kElle [traverse les ennemis et brise certains objets].\e
+[tk060]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Un indice : [Nuage].\e
+[tk061]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = La porte s'ouvrira si tous les ennemis sont anéantis.\kMais c'est inutile si vous ne les battez pas dans un certain ordre !\e
+[tk062]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Au-delà se trouve le [Héros].\kL'heure des comptes a sonné !\e
+[tk063]
+0 = Le [Héros] vous a capturé ! Trouvez vos [9 Pouvoirs] pour vous échapper !\e
+1 = Voici des [Pierres de Mana].\kEn ramasser assez fait grandir votre jauge de vie.\e
+2 = Si vous appuyez 2 fois dans une direction, vous pouvez faire une [Course].\kEssayez tout de suite !\e
+3 = Voici des [Pierres de Mana].\kElles ne sont plus ici...\e
+[tk064]
+0 = Sauvegarder ?\w
+1 = Sauvegarde terminée.\e
+[tk065]
+0 = Voulez-vous vraiment sauvegarder ?\w
+1 = Sauvegarde réussie.\e
+2 = Vous pouvez désormais vous transformer en [Chauve-souris] !\kAppuyez sur [Haut] en sautant pour vous transformer.\kTapotez la touche [Saut] pour voler.\kVous resterez déguisé jusqu'à ce que vous heurtiez un mur.\eVotre feu se charge tant que la touche [Feu] est maintenue.\kChargé au maximum, vous lancez une puissante flamme.\kElle traverse les ennemis et brise certains objets.\e

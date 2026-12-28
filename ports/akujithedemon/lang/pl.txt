@@ -1,0 +1,328 @@
+@code pl
+# Unofficial translation, not reviewed by a native speaker. Corrections welcome.
+[ui]
+NEW GAME = NOWA GRA
+CONTINUE = KONTYNUUJ
+OPTION = OPCJE
+EXIT = WYJŚCIE
+- OPTION - = - OPCJE -
+GAME LEVEL = POZIOM TRUDNOŚCI
+SE VOLUME = GŁOŚNOŚĆ EFEKTÓW
+MUSIC VOLUME = GŁOŚNOŚĆ MUZYKI
+LANGUAGE = JĘZYK
+GALLERY = GALERIA
+ON = WŁ.
+OFF = WYŁ.
+EASY = ŁATWY
+NORMAL = NORMALNY
+HARD = TRUDNY
+TIME = CZAS
+MANA = MANA
+---- RESULT ---- = ---- WYNIK ----
+RESET = OD NOWA
+Yes = Tak
+No = Nie
+[%s] is discovered! = Odkryto [%s]!
+Firing = Strzał
+Fire Plus = Ogień+
+Charging = Ładowanie
+Hi-Jumping = Wysoki skok
+Dashing = Bieg
+Wall Jumping = Skok od ściany
+Cloud = Chmura
+Bat = Nietoperz
+A Demon ruled this land... = Demon władał tą krainą...
+his name was Akuji. = nazywał się Akuji.
+Akuji liked mischief... = Akuji lubił psoty...
+This troubled the people! = To niepokoiło ludzi!
+Then, one day, a great hero = Aż pewnego dnia wielki bohater
+visited this country.. = odwiedził ten kraj..
+After much fighting, Akuji = Po długiej walce Akuji
+was defeated by this Hero. = został pokonany przez Bohatera.
+The Hero was praised through = Bohatera wychwalano w całym
+-out the land and became King. = kraju i został królem.
+Akuji's powers were sealed = Moce Akuji zostały zapieczętowane
+into nine stones.... = w dziewięciu kamieniach....
+And he was banished into a = A jego samego zesłano do
+dark Labyrinth. = mrocznego Labiryntu.
+Anyways. = Mimo to...
+In order for Akuji to = Aby Akuji mógł się zemścić
+have his revenge on the hero = na bohaterze, musi odnaleźć
+He must find his nine powers = swoje dziewięć mocy w tym
+in this underground labyrinth! = podziemnym labiryncie!
+Light covered Akuji as = Światło otoczyło Akuji, gdy
+he broke the last seal... = złamał ostatnią pieczęć...
+He's transforming back! = Znów się zmienia!
+What's going on?!? = Co się dzieje?!?
+His horns are all that grew..! = Urosły mu tylko rogi..!
+Akuji learned a lesson. = Akuji odebrał lekcję.
+Disgusted, he decides to = Zniesmaczony postanawia
+not cause mischief anymore. = już nie psocić.
+JUMP BUTTON = PRZYCISK SKOKU
+FIRE BUTTON = PRZYCISK OGNIA
+[tk001]
+0 = [Bohater] cię pojmał! Musisz odnaleźć swoje [9 Mocy], by uciec!\e
+1 = To są [Kamienie Many].\kZebranie odpowiedniej ilości zwiększy twój pasek życia.\e
+2 = Jeśli naciśniesz kierunek dwa razy, wykonasz [Bieg].\kWypróbuj to od razu!\e
+3 = To są [Kamienie Many].\kJuż ich tu nie ma...\e
+4 = Aby otworzyć te drzwi, potrzebujesz rangi „S”.\e
+[tk002]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+2 = Porozmawiaj z [Posągiem Diabła], aby zapisać grę.\kWarto zapisać grę, bo dalej jest niebezpiecznie.\e
+[tk003]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+2 = Zielone oczy nazywają się [Herohero].\kNie przejdziesz obok nich bez pewnego przedmiotu...\e
+3 = Teraz możesz strzelać klawiszem ognia.\kPokonany wróg czasem upuszcza [Przedmiot leczący].\e
+4 = Skok możesz dostroić, puszczając przycisk wcześniej.\e
+[tk004]
+0 = Zapisać?\w
+1 = Twoja gra została zapisana.\e
+2 = Znalazłeś [Księgę Galerii nr 1]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk005]
+0 = Zapisać postęp?\w
+1 = Dane zapisane.\e
+2 = Dalej czeka boss.\kKoniecznie zapisz grę.\e
+[tk006]
+0 = Zapisać tutaj?\w
+1 = Gra została zapisana.\e
+2 = Twoja [Moc skoku] wzrosła!\kMożesz teraz zwiedzać miejsca, których wcześniej nie widziałeś.\e
+[tk007]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+[tk008]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+2 = Ten twardy blok nazywa się [Gashi-gashi].\kNie rozbijesz go bez dostatecznej siły ognia.\e
+[tk009]
+0 = Zapisać grę?\w
+1 = OK. Zapis zakończony.\e
+2 = Drzwi są zamknięte, jak widzisz.\kGdzieś tu musi być [Przełącznik].\e
+[tk010]
+0 = Zapisać grę?\w
+1 = Gra zapisana.\e
+2 = Znalazłeś [Księgę Galerii nr 2]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk011]
+0 = Zapisać grę?\w
+1 = Gotowe.\e
+2 = Ta niebieska kulka nazywa się [Poyo-Poyo].\kJeśli na nią wskoczysz, odbijesz się bardzo wysoko!\e
+[tk012]
+0 = Zapisać postęp?\w
+1 = Gotowe!\e
+2 = Ta niebieska kulka nazywa się [Poyo-Poyo].\kJeśli na nią wskoczysz, odbijesz się bardzo wysoko!\kStrzałkami możesz też zmienić tor lotu.\kOczywiście, jeśli dobrze wyczujesz moment.\e
+[tk013]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Twoja [Moc ognia] wzrosła!\kTwój ogień leci dalej i jest dwa razy silniejszy.\e
+[tk014]
+0 = Zapisać postęp?\w
+1 = Zakończono.\e
+2 = Płomień zapali się, gdy skierujesz ogień na [Świecznik].\kGdy wszystkie będą zapalone...\e
+[tk015]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+[tk016]
+0 = Zapisać grę?\w
+1 = Twoja gra została zapisana.\e
+2 = Na szczycie tego klifu są dwa [Złote Kamienie Many].\kNa razie nie możesz ich dosięgnąć.\e
+3 = Przypomnienie: [Umiejętność 1]:\kBieg wykonasz, naciskając dwa razy klawisz kierunku.\kPrzypomnienie: [Umiejętność 2]:\kPrzyciskiem ognia wystrzelisz dwie kule ognia.\e
+4 = Znalazłeś [Księgę Galerii nr 3]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk017]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Uważaj na głowę!\e
+[tk018]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk019]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Jeśli wpadniesz do wody, koniec gry!\kStąpaj bardzo ostrożnie.\e
+[tk020]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Drzwi otworzą się, gdy naciśniesz wszystkie przełączniki.\e
+[tk021]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk022]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = [Skokiem od ściany] wejdziesz wyżej.\kNaciśnij skok, dotykając ściany, aby wykonać skok od ściany.\e
+[tk023]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Tędy do komnaty bossa.\kSzykuj się do walki!\e
+[tk024]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk025]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk026]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk027]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk028]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Jeden z tych [Kamieni Many] jest fałszywy.\kJeśli się dobrze przyjrzysz, zauważysz różnicę.\e
+[tk029]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk030]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk031]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Poprawna odpowiedź to [NNY].\kPomyśl o tym.\e
+[tk032]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Przez tę bramę przejdziesz dzięki [Chmurze].\kGdy ją masz, naciśnij [Dół] podczas skoku, aby się przemienić.\kTo także ukryje cię przed wrogami.\e
+[tk033]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk034]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk035]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk036]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Możesz się teraz zamaskować jako [Chmura].\kNaciśnij [Dół] podczas skoku, aby się przemienić.\kPowrót do normalnej postaci trwa, więc używaj tego z rozwagą.\e
+[tk037]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = [HenaHena] drżą.\kTe drzwi otworzą się, gdy je zniszczysz.\kOgień im nie szkodzi...\e
+[tk038]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = ↑ Wyjście z labiryntu.\e
+3 = Znalazłeś [Księgę Galerii nr 4]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk039]
+0 = Zapisać grę?\w
+1 = Gra zapisana.\e
+2 = Ta droga jest dla początkujących.\e
+[tk040]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Przypomnienie: [Umiejętność 1]:\kBieg wykonasz, naciskając dwa razy klawisz kierunku.\e
+3 = Przypomnienie: [Umiejętność 2]:\kPrzyciskiem ognia wystrzelisz dwie kule ognia.\e
+4 = Przypomnienie: [Umiejętność 3]:\kNaciśnij skok, dotykając ściany, aby wykonać skok od ściany.\e
+5 = Przypomnienie: [Umiejętność 4]:\kNaciśnij [Dół] podczas skoku, aby zmienić się w chmurę.\kPowrót do normalnej postaci trwa, więc używaj tego z rozwagą.\e
+6 = Przypomnienie: [Umiejętność 4b]:\kPrzez tę bramę przejdziesz dzięki [Chmurze].\kGdy ją masz, naciśnij [Dół] podczas skoku, aby się przemienić.\kTo także ukryje cię przed wrogami.\e
+7 = Znalazłeś [Księgę Galerii nr 5]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk041]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk042]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Ta czerwona kulka nazywa się [Boyo-Boyo].\kJeśli na nią wskoczysz, odbijesz się bardzo wysoko!\kStrzałkami możesz też zmienić tor lotu.\kZbliżaj się ostrożnie.\e
+[tk043]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Spróbuj użyć [Chmury].\e
+[tk044]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Użyj [Chmury], Luke...\e
+[tk045]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = To bez sensu, nawet jeśli będziesz pchać.\e
+3 = Znalazłeś [Księgę Galerii nr 6]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk046]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Ten twardy blok nazywa się [Goti-goti].\kNie rozbijesz go bez dostatecznej siły ognia.\e
+[tk047]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Podpowiedź: użyj [Chmury].\e
+[tk048]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = [Dodo] znika, gdy w niego strzelisz.\kNajłatwiej go zranić, gdy się pojawia.\kWykorzystaj tę chwilę, by go zabić!\e
+[tk049]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Radzę wypróbować [Chmurę].\e
+[tk050]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Daj szansę [Chmurze].\e
+[tk051]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Ta okrągła rzecz nazywa się [GoroGoro].\kMożna ją toczyć, strzelając do niej.\e
+[tk052]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Coś tam jest na górze.\kPewnie tam dotrzesz, jeśli zdobyłeś [Nietoperza].\kA tak przy okazji...\kJeśli naciśniesz w górę podczas skoku, przemienisz się.\kLataj, stukając w przycisk skoku!\e
+[tk053]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Nie próbuj dostać się do tamtej komnaty skokiem. To po prostu nie zadziała.\kAle z [Nietoperzem]...\kA tak przy okazji.\kJeśli naciśniesz w górę podczas skoku, przemienisz się.\kLataj, stukając w przycisk skoku!\e
+[tk054]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Spróbuj tu [Chmury]..\e
+[tk055]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Spróbuj użyć [Chmury].\e
+[tk056]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+2 = Wykorzystaj wroga na swoją korzyść w tej komnacie.\e
+[tk057]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Podpowiedź: [Chmura].\e
+3 = Znalazłeś [Księgę Galerii nr 7]!\kZajrzyj do niej w ekranie OPCJE po ukończeniu gry.\kZbierz wszystkie siedem!\e
+[tk058]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Podpowiedź: [Chmura].\e
+[tk059]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Akuji zyskał umiejętność przemiany w [Nietoperza]!\kNaciśnij [Górę] podczas skoku, aby się przemienić.\kNaciskaj wielokrotnie klawisz [Skok], aby latać.\kAkuji pozostanie zamaskowany, dopóki nie uderzy w ścianę.\e
+3 = Ogień Akuji ładuje się, gdy trzymasz klawisz [Ogień].\kPrzy pełnym naładowaniu Akuji wystrzeli potężny płomień.\k[Przebija wrogów i niszczy niektóre obiekty].\e
+[tk060]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Podpowiedź: [Chmura].\e
+[tk061]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = [1]\e
+3 = [2]\e
+4 = [3]\e
+5 = [4]\e
+6 = [5]\e
+7 = Drzwi otworzą się, gdy wszyscy wrogowie zostaną zgładzeni.\kAle to na nic, jeśli nie pokonasz ich w ustalonej kolejności!\e
+[tk062]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Za tymi drzwiami czeka [Bohater].\kNadeszła godzina rozrachunku!\e
+[tk063]
+0 = [Bohater] cię pojmał! Musisz odnaleźć swoje [9 Mocy], by uciec!\e
+1 = To są [Kamienie Many].\kZebranie odpowiedniej ilości zwiększy twój pasek życia.\e
+2 = Jeśli naciśniesz kierunek dwa razy, wykonasz [Bieg].\kWypróbuj to od razu!\e
+3 = To są [Kamienie Many].\kJuż ich tu nie ma...\e
+[tk064]
+0 = Zapisać grę?\w
+1 = Zapis zakończony.\e
+[tk065]
+0 = Na pewno chcesz zapisać?\w
+1 = Zapis udany.\e
+2 = Zyskałeś umiejętność przemiany w [Nietoperza]!\kNaciśnij [Górę] podczas skoku, aby się przemienić.\kNaciskaj wielokrotnie klawisz [Skok], aby latać.\kPozostaniesz zamaskowany, dopóki nie uderzysz w ścianę.\eTwój ogień ładuje się, gdy trzymasz klawisz [Ogień].\kPrzy pełnym naładowaniu wystrzelisz potężny płomień.\kPrzebija wrogów i niszczy niektóre obiekty.\e

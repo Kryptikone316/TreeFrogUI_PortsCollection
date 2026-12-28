@@ -142,6 +142,9 @@
 [submodule "ports/gormlessbubbling/source"]
 	path = ports/gormlessbubbling/source
 	url = https://github.com/Kryptikone316/gormless-bubbling-port.git
+[submodule "ports/akujithedemon/source"]
+	path = ports/akujithedemon/source
+	url = https://github.com/Kryptikone316/akujithedemon-port.git
 [submodule "ports/sdlpop/source"]
 	path = ports/sdlpop/source
 	url = https://github.com/Maheshivara/SDLPoP
