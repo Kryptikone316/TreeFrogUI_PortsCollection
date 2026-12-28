@@ -145,3 +145,6 @@
 [submodule "ports/celesteclassic/source"]
 	path = ports/celesteclassic/source
 	url = https://github.com/Kryptikone316/cceleste-port.git
+[submodule "ports/agamewithakitty/source"]
+	path = ports/agamewithakitty/source
+	url = https://github.com/Kryptikone316/A-Game-With-A-Kitty-port.git
