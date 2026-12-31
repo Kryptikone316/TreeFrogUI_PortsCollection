@@ -1,0 +1,17 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "atomiks",
+  "name": "Atomiks",
+  "launcher": "Atomiks.sh",
+  "launch": {
+    "type": "native",
+    "binary": "atomiks.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/atomiks-1.0.4.1.tar.gz"],
+    ["gamedata/data.h", "gamedata/levels.h"]
+  ],
+  "setup_guide": "docs/setup/atomiks.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/atomiks.md"
+}

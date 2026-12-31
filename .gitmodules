@@ -155,3 +155,6 @@
 [submodule "ports/agamewithakitty/source"]
 	path = ports/agamewithakitty/source
 	url = https://github.com/Kryptikone316/A-Game-With-A-Kitty-port.git
+[submodule "ports/atomiks/source"]
+	path = ports/atomiks/source
+	url = https://github.com/Kryptikone316/atomiks-port.git

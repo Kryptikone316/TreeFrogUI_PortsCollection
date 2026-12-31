@@ -1,0 +1,4 @@
+Copy the Atomiks source download (atomiks-1.0.4.1.tar.gz) into this folder, as it is, then start the port.
+The port does not include the game's graphics, levels, sounds or music.
+Download: https://sourceforge.net/projects/atomiks/files/v1.0.4.1/
+Setup guide: https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/atomiks.md
